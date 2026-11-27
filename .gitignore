@@ -3,5 +3,7 @@ research/*.xml
 research/feed-index.json
 research/verified-index.json
 research/guardian*.json
+research/provenance.json
+stories.json
 __pycache__/
 out*/

@@ -2,13 +2,18 @@
 from pathlib import Path
 from datetime import datetime, timezone
 import json
+import csv
 import math
 from PIL import Image, ImageDraw, ImageFont
 from news_data import STORIES, EXCLUDED
 
 ROOT = Path(__file__).resolve().parent
-P = json.loads((ROOT / 'research/provenance.json').read_text())
-RECORDS = P['records']
+P = json.loads((ROOT / 'research/window.json').read_text())
+with (ROOT / 'research/source-evidence.csv').open(newline='') as evidence_file:
+    RECORDS = {
+        row['id']: dict(row, timestamp=row['feed_timestamp'])
+        for row in csv.DictReader(evidence_file)
+    }
 def dt(s):
     return datetime.fromisoformat(s.replace('Z', '+00:00'))
 start, cutoff = dt(P['window_start_utc']), dt(P['cutoff_utc'])
