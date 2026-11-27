@@ -1,0 +1,7 @@
+research/article-*.html
+research/*.xml
+research/feed-index.json
+research/verified-index.json
+research/guardian*.json
+__pycache__/
+out*/
