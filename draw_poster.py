@@ -2,18 +2,22 @@
 from pathlib import Path
 from datetime import datetime, timezone
 import json
-import csv
 import math
 from PIL import Image, ImageDraw, ImageFont
-from news_data import STORIES, EXCLUDED
+from news_data import STORIES, EXCLUDED, EVIDENCE, WINDOW_START_UTC, CUTOFF_UTC
 
 ROOT = Path(__file__).resolve().parent
-P = json.loads((ROOT / 'research/window.json').read_text())
-with (ROOT / 'research/source-evidence.csv').open(newline='') as evidence_file:
-    RECORDS = {
-        row['id']: dict(row, timestamp=row['feed_timestamp'])
-        for row in csv.DictReader(evidence_file)
-    }
+P = dict(window_start_utc=WINDOW_START_UTC, cutoff_utc=CUTOFF_UTC)
+RECORDS = {
+    str(idx): dict(timestamp=feed_timestamp, first_published=first_published,
+                   source=source, url=url)
+    for idx, (feed_timestamp, first_published, _, _, source, url) in EVIDENCE.items()
+}
+RECHECK = {'selected': {
+    str(idx): dict(earliest_verified_report=earliest_verified_report,
+                   event_time_utc=event_time_utc)
+    for idx, (_, _, earliest_verified_report, event_time_utc, _, _) in EVIDENCE.items()
+}}
 def dt(s):
     return datetime.fromisoformat(s.replace('Z', '+00:00'))
 start, cutoff = dt(P['window_start_utc']), dt(P['cutoff_utc'])
@@ -21,7 +25,6 @@ assert len(STORIES) == 50
 assert len({r[0] for r in STORIES}) == 50
 assert len({r[3] for r in STORIES}) == 7
 assert len({r[4] for r in STORIES}) == 20
-RECHECK = json.loads((ROOT / 'research/revision-evidence.json').read_text())
 assert not {112, 115, 117, 28, 45, 135, 136, 51, 67, 185} & {r[0] for r in STORIES}
 for row in STORIES:
     evidence = RECORDS[str(row[0])]

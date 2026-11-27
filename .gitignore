@@ -1,14 +1,4 @@
-research/article-*.html
-research/*.xml
-research/feed-index.json
-research/verified-index.json
-research/guardian*.json
-research/provenance.json
-research/revision-article-*.html
-research/revision-search-*.html
-research/revision-eye.html
-research/revision-nz-official.html
-research/revision-ons.html
-research/revision-quake-page.html
+stories.json
+research/
 __pycache__/
 out*/

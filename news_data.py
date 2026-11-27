@@ -2,7 +2,7 @@
 
 Each record names its freshly fetched feed-index record, headline, summary,
 region, field, and approximate latitude/longitude. Times are validated by
-draw_poster.py against the saved feed and original publication metadata.
+draw_poster.py against the compact evidence records below.
 """
 
 STORIES = [
@@ -65,3 +65,66 @@ EXCLUDED = [
     (120, "UK–EU treaty termination clause"),
     (177, "Iowa controlled explosives blast"),
 ]
+
+WINDOW_START_UTC = '2026-11-26T10:00:00Z'
+CUTOFF_UTC = '2026-11-27T02:51:33Z'
+
+# (feed_timestamp, first_published, earliest_verified_report, event_time_utc,
+#  source, url); excluded items have no revision recheck timestamps.
+EVIDENCE = {
+    24: ('2026-11-26T16:32:31Z', '2026-11-26T16:32:31Z', '2026-11-26T16:32:31Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait'),
+    201: ('2026-11-27T00:48:11Z', '2026-11-27T00:48:11.697Z', '2026-11-27T00:48:11.697Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o'),
+    18: ('2026-11-26T18:07:18Z', '2026-11-26T18:07:18Z', '2026-11-26T18:07:18Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years'),
+    19: ('2026-11-26T17:53:44Z', '2026-11-26T17:53:44Z', '2026-11-26T17:53:44Z', None, 'Al Jazeera', 'https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine'),
+    25: ('2026-11-26T22:49:27Z', '2026-11-26T22:41:45.763Z', '2026-11-26T22:41:45.763Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c820q9wgrpyyo'),
+    7: ('2026-11-26T20:34:34Z', '2026-11-26T20:34:34Z', '2026-11-26T20:34:34Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations'),
+    13: ('2026-11-26T19:09:39Z', '2026-11-26T19:09:39Z', '2026-11-26T19:09:39Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship'),
+    216: ('2026-11-27T00:26:40.040Z', '2026-11-27T00:26:40.040Z', '2026-11-27T00:26:40.040Z', '2026-11-27T00:07:00.857Z', 'USGS', 'https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udt9&format=geojson'),
+    111: ('2026-11-26T12:16:06Z', '2026-11-26T12:16:06.701Z', '2026-11-26T12:16:06.701Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c3gre90l0g45o'),
+    9: ('2026-11-26T20:31:50Z', '2026-11-26T20:31:50Z', '2026-11-26T20:31:50Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris'),
+    205: ('2026-11-27T00:11:16Z', '2026-11-27T00:11:16Z', '2026-11-27T00:11:16Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending'),
+    3: ('2026-11-26T22:51:55Z', '2026-11-26T22:51:55Z', '2026-11-26T22:51:55Z', None, 'Al Jazeera', 'https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test'),
+    4: ('2026-11-26T22:06:54Z', '2026-11-26T22:06:54Z', '2026-11-26T22:06:54Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted'),
+    31: ('2026-11-26T22:06:24Z', '2026-11-26T22:06:24.819Z', '2026-11-26T22:06:24.819Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o'),
+    206: ('2026-11-26T19:43:09Z', '2026-11-26T17:06:51.543Z', '2026-11-26T13:03:29.690Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/ck792l8ndqyqo'),
+    6: ('2026-11-26T21:04:39Z', '2026-11-26T21:04:39Z', '2026-11-26T21:04:39Z', None, 'Al Jazeera', 'https://www.aljazeera.com/video/newsfeed/2026/11/26/bangladesh-garment-workers-clash-with-police-over-low-wages'),
+    11: ('2026-11-26T19:44:05Z', '2026-11-26T19:44:05Z', '2026-11-26T19:44:05Z', None, 'Al Jazeera', 'https://www.aljazeera.com/video/newsfeed/2026/11/26/peru-burns-more-than-10-tonnes-of-seized-drugs'),
+    23: ('2026-11-26T16:49:59Z', '2026-11-26T16:49:59Z', '2026-11-26T16:49:59Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown'),
+    2: ('2026-11-26T23:07:36Z', '2026-11-26T23:07:36Z', '2026-11-26T23:07:36Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack'),
+    12: ('2026-11-26T19:19:12Z', '2026-11-26T19:19:12Z', '2026-11-26T19:19:12Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again'),
+    21: ('2026-11-26T17:32:21Z', '2026-11-26T17:32:21Z', '2026-11-26T17:32:21Z', None, 'Al Jazeera', 'https://www.aljazeera.com/video/newsfeed/2026/11/26/syrian-children-continue-learning-amid-the-ruins-of-war-in-idlib'),
+    1: ('2026-11-26T23:37:17Z', '2026-11-26T23:37:17Z', '2026-11-26T23:37:17Z', None, 'Al Jazeera', 'https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag'),
+    109: ('2026-11-26T14:44:26Z', '2026-11-26T14:44:26.103Z', '2026-11-26T14:44:26.103Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cmlyd76kyx44o'),
+    202: ('2026-11-27T02:22:37Z', '2026-11-27T01:35:11.441Z', '2026-11-27T01:35:11.441Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c670278qk879o'),
+    176: ('2026-11-26T18:22:28Z', '2026-11-26T18:22:28.035Z', '2026-11-26T18:22:28.035Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c6y4jyx2m172o'),
+    17: ('2026-11-26T18:27:27Z', '2026-11-26T18:27:27Z', '2026-11-26T18:27:27Z', None, 'Al Jazeera', 'https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation'),
+    10: ('2026-11-26T20:19:22Z', '2026-11-26T20:19:22Z', '2026-11-26T20:19:22Z', None, 'Al Jazeera', 'https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child'),
+    14: ('2026-11-26T19:07:44Z', '2026-11-26T19:07:44Z', '2026-11-26T19:07:44Z', None, 'Al Jazeera', 'https://www.aljazeera.com/news/2026/11/26/behind-the-doors-of-psychiatric-institutions-patient-care-turns-into-abuse'),
+    26: ('2026-11-26T19:00:33Z', '2026-11-26T18:18:43.967Z', '2026-11-26T18:18:43.967Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/ck053j37yr9lo'),
+    32: ('2026-11-26T23:17:12Z', '2026-11-26T23:17:12.619Z', '2026-11-26T23:17:12.619Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/ck2057x387ego'),
+    34: ('2026-11-26T16:29:54Z', '2026-11-26T16:05:35.461Z', '2026-11-26T16:05:35.461Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cw24ez32d1n4o'),
+    47: ('2026-11-26T18:22:31Z', '2026-11-26T15:46:08.176Z', '2026-11-26T15:46:08.176Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c6808dv4e817o'),
+    48: ('2026-11-26T14:53:37Z', '2026-11-26T14:53:37.003Z', '2026-11-26T14:53:37.003Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o'),
+    133: ('2026-11-27T00:02:19Z', '2026-11-27T00:02:19.233Z', '2026-11-27T00:02:19.233Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c52e8k19y94mo'),
+    134: ('2026-11-26T12:03:49Z', '2026-11-26T12:03:49.220Z', '2026-11-26T12:03:49.220Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo'),
+    213: ('2026-11-26T13:40:46Z', '2026-11-26T13:40:46.825Z', '2026-11-26T13:40:46.825Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/c62klzxvyzyqo'),
+    210: ('2026-11-26T18:14:18Z', '2026-11-26T14:28:15.260Z', '2026-11-26T14:28:15.260Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cm5y108evd7qo'),
+    131: ('2026-11-26T14:00:20Z', '2026-11-26T14:00:20.672Z', '2026-11-26T14:00:20.672Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cwg5r02zel9qo'),
+    175: ('2026-11-26T22:54:18Z', '2026-11-26T22:54:18.792Z', '2026-11-26T22:54:18.792Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo'),
+    130: ('2026-11-26T23:08:12Z', '2026-11-26T23:08:12.808Z', '2026-11-26T23:08:12.808Z', None, 'BBC', 'https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo'),
+    214: ('2026-11-26T21:25:00Z', '2026-11-26T18:54:27.540Z', '2026-11-26T18:54:27.540Z', None, 'BBC', 'https://www.bbc.co.uk/sport/boxing/articles/cwj3klxj10edo'),
+    203: ('2026-11-27T00:43:03Z', '2026-11-27T00:13:11.085Z', '2026-11-27T00:13:11.085Z', None, 'BBC', 'https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o'),
+    55: ('2026-11-26T17:20:42Z', '2026-11-26T15:05:58.356Z', '2026-11-26T15:05:58.356Z', None, 'BBC', 'https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo'),
+    56: ('2026-11-26T17:12:45Z', '2026-11-26T17:12:45.893Z', '2026-11-26T17:12:45.893Z', None, 'BBC', 'https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o'),
+    53: ('2026-11-26T21:20:37Z', '2026-11-26T21:20:37.750Z', '2026-11-26T21:20:37.750Z', None, 'BBC', 'https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo'),
+    70: ('2026-11-26T15:58:38Z', '2026-11-26T15:58:38.806Z', '2026-11-26T15:58:38.806Z', None, 'BBC', 'https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o'),
+    80: ('2026-11-26T18:00:31Z', '2026-11-26T18:00:31.606Z', '2026-11-26T18:00:31.606Z', None, 'BBC', 'https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o'),
+    30: ('2026-11-26T23:03:16Z', '2026-11-26T23:03:16.831Z', '2026-11-26T23:03:16.831Z', None, 'BBC', 'https://www.bbc.co.uk/news/videos/c6evr2y40v0jo'),
+    207: ('2026-11-27T00:09:30Z', '2026-11-27T00:09:30.576Z', '2026-11-27T00:09:30.576Z', None, 'BBC', 'https://www.bbc.co.uk/weather/videos/c6y0xq8y757ko'),
+    60: ('2026-11-26T11:45:31Z', '2026-11-26T11:45:31.770Z', '2026-11-26T11:45:31.770Z', None, 'BBC', 'https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo'),
+    174: ('2026-11-26T23:25:44Z', '2026-11-26T03:27:33.363Z', None, None, 'BBC', 'https://www.bbc.co.uk/news/articles/ckm2mz3prq77o'),
+    113: ('2026-11-26T10:25:51Z', '2026-11-26T09:23:23.151Z', None, None, 'BBC', 'https://www.bbc.co.uk/news/articles/c61wr87wyg5wo'),
+    114: ('2026-11-26T12:33:23Z', '2026-11-25T21:43:46.161Z', None, None, 'BBC', 'https://www.bbc.co.uk/news/articles/cmp3vk6vr44po'),
+    120: ('2026-11-26T15:23:17Z', '2026-11-26T02:13:00.286Z', None, None, 'BBC', 'https://www.bbc.co.uk/news/articles/c98r7p65edvgo'),
+    177: ('2026-11-26T10:38:35Z', '2026-11-25T18:48:48.868Z', None, None, 'BBC', 'https://www.bbc.co.uk/news/articles/cwg7l5ve251ko'),
+}
