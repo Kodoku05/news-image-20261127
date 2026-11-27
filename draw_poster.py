@@ -19,10 +19,18 @@ def dt(s):
 start, cutoff = dt(P['window_start_utc']), dt(P['cutoff_utc'])
 assert len(STORIES) == 50
 assert len({r[0] for r in STORIES}) == 50
+assert len({r[3] for r in STORIES}) == 7
+assert len({r[4] for r in STORIES}) == 20
+RECHECK = json.loads((ROOT / 'research/revision-evidence.json').read_text())
+assert not {112, 115, 117, 28, 45, 135, 136, 51, 67, 185} & {r[0] for r in STORIES}
 for row in STORIES:
     evidence = RECORDS[str(row[0])]
     assert start <= dt(evidence['timestamp']) <= cutoff
     assert start <= dt(evidence['first_published']) <= cutoff
+    recheck = RECHECK['selected'][str(row[0])]
+    assert start <= dt(recheck['earliest_verified_report']) <= cutoff
+    if recheck.get('event_time_utc'):
+        assert start <= dt(recheck['event_time_utc']) <= cutoff
 for idx, _ in EXCLUDED:
     assert dt(RECORDS[str(idx)]['first_published']) < start
 
@@ -79,7 +87,7 @@ def paragraph(x,y,value,width,size=12,leading=15,bold=False,fill=INK,maxlines=No
 
 short_region={'Middle East':'ME','Africa':'AF','Europe':'EU','North America':'NA','Latin America':'LA','Asia-Pacific':'AP','South Asia':'SA'}
 confirmed={24:'BBC + AJ',111:'BBC + AJ',109:'BBC + AJ'}
-def outlet(idx):return 'AJ' if RECORDS[str(idx)]['source']=='Al Jazeera' else 'BBC'
+def outlet(idx):return {'Al Jazeera':'AJ','BBC':'BBC','USGS':'USGS'}[RECORDS[str(idx)]['source']]
 def status(idx,full=False):
     if idx in confirmed:return ('CONFIRMED ' if full else 'C·')+confirmed[idx]
     return ('REPORTED ' if full else 'R·')+outlet(idx)
@@ -90,7 +98,7 @@ text(20,9,'THE WORLD / EARLY EDITION',12,GOLD,True)
 text(20,27,'FRIDAY 27 NOVEMBER 2026',35,WHITE,True)
 regions=len({r[3] for r in STORIES}); fields=len({r[4] for r in STORIES})
 text(22,71,f'{len(STORIES)} STORIES  ·  {regions} REGIONS  ·  {fields} FIELDS',13,GOLD,True)
-text(22,93,'Gulf insecurity, wider HIV protection, a delayed return to civilian rule.',15,WHITE)
+text(22,93,'Gulf insecurity, a Kenyan fight for justice, a delayed return to civilian rule.',15,WHITE)
 
 # Two UTC dates are shown so the midnight boundary cannot be mistaken.
 text(20,120,'REPORTING CLOCK / UTC',10,INK,True)
@@ -102,11 +110,6 @@ for hour in (0,6,12,18,24):
     x=x0+(x1-x0)*hour/24
     line((x,139,x,147),MUTED)
     text(x-8,149,f'{hour:02}:00',8.2,MUTED)
-for story_no,idx in [(1,24),(2,112),(3,18)]:
-    t=dt(RECORDS[str(idx)]['timestamp'])
-    x=x0+(x1-x0)*(t.hour+t.minute/60)/24
-    ellipse((x-7,134,x+7,148),ORANGE)
-    text(x-3.3,134.5,story_no,9,WHITE,True)
 text(295,120,'Colour begins at 26 Nov 10:00; pins = lead feed times',8.5,MUTED)
 text(702,120,'27 NOV · TO '+cutoff.strftime('%H:%M')+' ONLY',10,TEAL,True)
 box((704,141,1000,145),'#DCE0DA')
@@ -115,6 +118,12 @@ for hour in (0,6,12,18,24):
     x=704+296*hour/24
     text(x-6,149,f'{hour:02}',8.2,MUTED)
 text(792,132,'Rest of UTC day has not elapsed',8.3,MUTED)
+for story_no,row in enumerate(STORIES[:3],1):
+    t=dt(RECORDS[str(row[0])]['timestamp'])
+    fraction=(t.hour+t.minute/60)/24
+    x=x0+(x1-x0)*fraction if t.date()==start.date() else 704+296*fraction
+    ellipse((x-7,134,x+7,148),ORANGE)
+    text(x-3.3,134.5,story_no,9,WHITE,True)
 
 def gulf_scene(x,y,w,h):
     box((x,y,x+w,y+h),'#DFEBE6')
@@ -128,17 +137,17 @@ def gulf_scene(x,y,w,h):
         ellipse((x+a-4,y+32,x+a+29,y+49),GOLD)
         box((x+a-6,y+45,x+a+31,y+50),GOLD)
     text(x+200,y+50,'GULF',9,TEAL,True)
-def hiv_scene(x,y,w,h):
+def justice_scene(x,y,w,h):
     box((x,y,x+w,y+h),'#DFEBE6')
     poly([(x+23,y+4),(x+58,y+2),(x+78,y+19),(x+67,y+36),(x+58,y+61),(x+43,y+67),(x+37,y+47),(x+22,y+36),(x+11,y+18)],TEAL)
-    ellipse((x+45,y+43,x+54,y+52),GOLD)
-    box((x+100,y+12,x+131,y+54),WHITE,TEAL,2)
-    box((x+107,y+6,x+124,y+14),NAVY)
-    box((x+112,y+23,x+119,y+43),TEAL)
-    box((x+106,y+29,x+125,y+36),TEAL)
-    text(x+150,y+6,'2 DOSES / YEAR',13,TEAL,True)
-    text(x+150,y+26,'$40',27,TEAL,True)
-    text(x+222,y+40,'expected',9,INK)
+    ellipse((x+60,y+28,x+68,y+36),GOLD)
+    line((x+108,y+12,x+108,y+56),NAVY,3)
+    line((x+85,y+23,x+131,y+23),NAVY,3)
+    poly([(x+87,y+24),(x+78,y+44),(x+96,y+44)],TEAL)
+    poly([(x+129,y+24),(x+120,y+44),(x+138,y+44)],TEAL)
+    box((x+95,y+55,x+121,y+59),NAVY)
+    text(x+150,y+9,'FIRST INTERVIEW',13,TEAL,True)
+    text(x+150,y+32,'LAMU / KENYA',15,TEAL,True)
 def ballot_scene(x,y,w,h):
     box((x,y,x+w,y+h),'#DFEBE6')
     box((x+18,y+27,x+85,y+66),NAVY)
@@ -150,13 +159,13 @@ def ballot_scene(x,y,w,h):
     text(x+110,y+23,'→ NOV 2028',24,ORANGE,True)
     text(x+110,y+53,'ELECTION POSTPONED',9,INK,True)
 
-lead_titles=['Kuwait strike kills\ntwo Italians','Cheaper HIV jab\nreaches Africa','Guinea-Bissau\ndelays vote to 2028']
+lead_titles=['Kuwait strike kills\ntwo Italians','Kenyan recounts\nwrongful conviction','Guinea-Bissau\ndelays vote to 2028']
 for j,row in enumerate(STORIES[:3]):
     idx,headline,summary,region,field,lat,lon=row
     x=20+j*332; y=173; w=320
     box((x,y,x+w,384),WHITE)
     box((x,y,x+w,y+4),[ORANGE,TEAL,GOLD][j])
-    [gulf_scene,hiv_scene,ballot_scene][j](x+10,y+12,300,68)
+    [gulf_scene,justice_scene,ballot_scene][j](x+10,y+12,300,68)
     text(x+12,y+84,f'0{j+1} / {region.upper()} · {field.upper()}',9.6,TEAL,True)
     paragraph(x+11,y+101,lead_titles[j],300,24,27,True,maxlines=2)
     paragraph(x+12,y+159,summary,295,11.5,14,maxlines=3)
@@ -231,7 +240,7 @@ for j,row in enumerate(STORIES[:15]):
     line((px,py,lx,ly),ORANGE,.6)
     ellipse((lx-5,ly-5,lx+5,ly+5),NAVY)
     text(lx-(3 if j<9 else 4.5),ly-4.7,j+1,6.8,WHITE,True)
-places=['Kuwait','Zambia','G.-Bissau','Brussels','Ukraine','Jazan','US court','Bangkok','Cairo','Mexico','Gaza','Canada','CIA report','UK flu','UK migration']
+places=['Kuwait','Kenya','G.-Bissau','Brussels','Ukraine','Jazan','US court','Solomons','Cairo','Mexico','Argentina','Canada','CIA report','UK flu','UK remarks']
 for j,name in enumerate(places):
     x=327+(j//5)*89;y=915+(j%5)*13
     fit(x,y,f'{j+1} {name}',86,8.2,7.8,INK)
@@ -244,7 +253,7 @@ for j,(idx,label) in enumerate(EXCLUDED):
     fit(619,914+j*12.5,f'{label} · {stamp} UTC',373,9,8.3,INK)
 
 box((0,990,1024,1024),NAVY)
-text(20,994,'Sources: BBC · Al Jazeera (AJ); CIA brief attributes a New York Times investigation.',10,WHITE)
+text(20,994,'Sources: BBC · Al Jazeera (AJ) · USGS; CIA brief attributes a New York Times investigation.',10,WHITE)
 footer=f'Reported 27 Nov 2026 · Window: 26 Nov 10:00–27 Nov {cutoff.strftime("%H:%M:%S")} UTC · Early edition, not the full day'
 fit(20,1009,footer,985,10,9,WHITE)
 
@@ -255,6 +264,6 @@ assert (ROOT/'entry.png').stat().st_size<=1024*1024
 manifest=[]
 for n,row in enumerate(STORIES,1):
     idx,headline,summary,region,field,lat,lon=row
-    manifest.append(dict(number=n,headline=headline,summary=summary,region=region,field=field,status='CONFIRMED' if idx in confirmed else 'REPORTED',sources=confirmed.get(idx,RECORDS[str(idx)]['source']),feed_timestamp=RECORDS[str(idx)]['timestamp'],first_published=RECORDS[str(idx)]['first_published'],url=RECORDS[str(idx)]['url']))
+    manifest.append(dict(number=n,headline=headline,summary=summary,region=region,field=field,status='CONFIRMED' if idx in confirmed else 'REPORTED',sources=confirmed.get(idx,RECORDS[str(idx)]['source']),feed_timestamp=RECORDS[str(idx)]['timestamp'],first_published=RECORDS[str(idx)]['first_published'],earliest_verified_report=RECHECK['selected'][str(idx)]['earliest_verified_report'],url=RECORDS[str(idx)]['url']))
 (ROOT/'stories.json').write_text(json.dumps(dict(cutoff_utc=P['cutoff_utc'],window_start_utc=P['window_start_utc'],story_count=len(STORIES),region_count=regions,field_count=fields,stories=manifest),indent=2,ensure_ascii=False)+'\n')
 print(json.dumps(dict(bytes=(ROOT/'entry.png').stat().st_size,dimensions=list(im.size),stories=len(STORIES),regions=regions,fields=fields,cutoff=P['cutoff_utc'])))

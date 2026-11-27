@@ -1,0 +1,2120 @@
+{
+  "fetched_via": "curl -L --fail --max-time 40 -sS <source URL>; JSON-LD and article paragraphs extracted locally without network libraries.",
+  "cutoff_utc": "2026-11-27T02:51:33Z",
+  "window_start_utc": "2026-11-26T10:00:00Z",
+  "scope": "Earliest verified means earliest established by fetched sources, not exhaustive worldwide search; new interviews/analysis/features are framed explicitly. Event timing separately assessed; uncertain older items replaced.",
+  "selected": {
+    "24": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
+      "first_published": "2026-11-26T16:32:31Z",
+      "earliest_verified_report": "2026-11-26T16:32:31Z",
+      "response_sha256": "74fc34462e3aae2f87d438f346942f43440b173a8ae7158a73d47c1f13e3b099",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "datePublished": "2026-11-26T16:32:31Z",
+          "dateModified": "2026-11-27T01:39:14Z",
+          "description": "Iran has strongly denied any involvement in the fatal incident.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "uploadDate": "2026-11-26T16:32:31Z",
+          "description": "Iran has strongly denied any involvement in the fatal incident."
+        }
+      ],
+      "source_excerpts": [
+        "Iran has strongly denied any involvement in the fatal incident.",
+        "Two Italians have died from their injuries in Kuwait, after being hit by falling debris as authorities said they tried to intercept incoming Iranian drones."
+      ],
+      "story_number": 1
+    },
+    "201": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o",
+      "first_published": "2026-11-27T00:48:11.697Z",
+      "earliest_verified_report": "2026-11-27T00:48:11.697Z",
+      "response_sha256": "7c203ab1b80b05c67594facc2f36804f25d0c3795d4adfd27034330da82e4344",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Tebbutt attack in Lamu: Kenyan Ali Kololo says Met Police ruined his life",
+          "datePublished": "2026-11-27T00:48:11.697Z",
+          "dateModified": "2026-11-27T00:48:11.697Z",
+          "description": "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu.",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o"
+        }
+      ],
+      "source_excerpts": [
+        "Kololo is suing the Met, claiming a senior officer, former Detective Superintendent Neil Hibberd, gave misleading evidence at his trial and acted unlawfully to secure his conviction.",
+        "In his first media interview, he told the BBC about his 15-year ordeal and his fight for compensation, which the Met is challenging in court."
+      ],
+      "eligibility": "First media interview, explicitly identified in the source; old conviction is context.",
+      "story_number": 2
+    },
+    "18": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
+      "first_published": "2026-11-26T18:07:18Z",
+      "earliest_verified_report": "2026-11-26T18:07:18Z",
+      "response_sha256": "ca80287c681ce20f64b21b855a24cb447cbb34eaf6b03872127f686c79e7bff1",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Guinea-Bissau military leaders delay presidential election until 2028",
+          "datePublished": "2026-11-26T18:07:18Z",
+          "dateModified": "2026-11-26T19:24:37Z",
+          "description": "Military leaders say presidential and legislative poll scheduled for December 6 will now take place in November 2028.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years"
+        }
+      ],
+      "source_excerpts": [
+        "Military leaders say presidential and legislative poll scheduled for December 6 will now take place in November 2028.",
+        "Guinea-Bissau’s military leaders have delayed next month’s presidential and legislative election by two years, pushing back a vote that was meant to return the country to civilian rule."
+      ],
+      "story_number": 3
+    },
+    "19": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+      "first_published": "2026-11-26T17:53:44Z",
+      "earliest_verified_report": "2026-11-26T17:53:44Z",
+      "response_sha256": "7b548546fa699ebd60ec901d696231f0b4203817bdba50e0939b5687a4fea71f",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "EU leaders struggle to agree on long-term budget, $49bn Ukraine loan",
+          "datePublished": "2026-11-26T17:53:44Z",
+          "dateModified": "2026-11-26T19:42:31Z",
+          "description": "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine"
+        }
+      ],
+      "source_excerpts": [
+        "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034 as well as a new loan for Ukraine.",
+        "European Union leaders are struggling to reach a deal on the bloc’s nearly $1.76 trillion budget proposal for 2028 to 2034 and agree a new $49bn loan to help Ukraine meet its economic and military needs next year."
+      ],
+      "story_number": 4
+    },
+    "25": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
+      "first_published": "2026-11-26T22:41:45.763Z",
+      "earliest_verified_report": "2026-11-26T22:41:45.763Z",
+      "response_sha256": "c540318d273c7688995edc9181baa56670060e774395db719a407c5846aa002f",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough",
+          "datePublished": "2026-11-26T22:41:45.763Z",
+          "dateModified": "2026-11-26T22:49:27.808Z",
+          "description": "Ukraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+        }
+      ],
+      "source_excerpts": [
+        "Watch: Zelensky questions \"strange'\" Trump-Putin friendship in BBC interview",
+        "Volodymyr Zelensky has voiced deep frustration with the US, saying that delays in delivering vital anti-ballistic missiles are costing Ukrainian lives and complaining that the US is not pushing Russia hard enough during peace talks."
+      ],
+      "story_number": 5
+    },
+    "7": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+      "first_published": "2026-11-26T20:34:34Z",
+      "earliest_verified_report": "2026-11-26T20:34:34Z",
+      "response_sha256": "ddb19772d7006ebd3c8ad7311a6889d613b132a30a349f7ae7e7c5a7c0bc05b2",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+          "datePublished": "2026-11-26T20:34:34Z",
+          "dateModified": "2026-11-26T20:48:28Z",
+          "description": "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+          "uploadDate": "2026-11-26T20:34:34Z",
+          "description": "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says."
+        }
+      ],
+      "source_excerpts": [
+        "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says.",
+        "An aerial projectile has hit an oil refinery in Saudi Arabia’s city of Jazan, killing one worker and injuring several other people, according to the country’s Ministry of Energy."
+      ],
+      "story_number": 6
+    },
+    "13": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship",
+      "first_published": "2026-11-26T19:09:39Z",
+      "earliest_verified_report": "2026-11-26T19:09:39Z",
+      "response_sha256": "b323376983c926fb23cd67b61e998b00f2bef63eca6f8e34e9de47c6f90b308c",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Judge strikes down Trump’s latest restrictions on US birthright citizenship",
+          "datePublished": "2026-11-26T19:09:39Z",
+          "dateModified": "2026-11-26T19:09:39Z",
+          "description": "After a Supreme Court ruling against it, the Trump administration had tried a narrower set of restrictions.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship"
+        }
+      ],
+      "source_excerpts": [
+        "After a Supreme Court ruling against it, the Trump administration had tried a narrower set of restrictions.",
+        "A United States federal judge has blocked an attempt by President Donald Trump’s administration to deny birthright citizenship to certain categories of US-born children whose parents it argued were not subject to US jurisdiction."
+      ],
+      "story_number": 7
+    },
+    "216": {
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udt9&format=geojson",
+      "first_published": "2026-11-27T00:26:40.040Z",
+      "earliest_verified_report": "2026-11-27T00:26:40.040Z",
+      "event_time_utc": "2026-11-27T00:07:00.857Z",
+      "report_timestamp_basis": "QuakeML eventParameters creationInfo/creationTime; earliest verified product, not a claim of first-ever alert.",
+      "product_url": "https://earthquake.usgs.gov/product/origin/us6000udt9/us/1795739200040/quakeml.xml",
+      "product_sha256": "a8e72cec31a196fa0f44a80ce2ddea46a65de4d89dc11f9ddb14a100954ad5ca",
+      "eligibility": "The official earthquake origin is after the boundary, independently ruling out an earlier report of this actual earthquake.",
+      "story_number": 8
+    },
+    "111": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o",
+      "first_published": "2026-11-26T12:16:06.701Z",
+      "earliest_verified_report": "2026-11-26T12:16:06.701Z",
+      "response_sha256": "a9721b410420ba2fac21158885ba8701bc87abfa36b5fdeb95bb2e1ceb2d54d1",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+          "datePublished": "2026-11-26T12:16:06.701Z",
+          "dateModified": "2026-11-26T12:16:06.701Z",
+          "description": "Officials say the man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
+          "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o"
+        }
+      ],
+      "source_excerpts": [
+        "Egyptian authorities have arrested a man accused of causing a tanker crash and massive fire that killed 31 people on a busy Cairo highway.",
+        "The public prosecutor's office said the motorist had confessed to driving at 110km/h (68mph) along a section of ring road, to the north of the old city centre, and clipping the tanker with the side of his car as he changed lanes."
+      ],
+      "story_number": 9
+    },
+    "9": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris",
+      "first_published": "2026-11-26T20:31:50Z",
+      "earliest_verified_report": "2026-11-26T20:31:50Z",
+      "response_sha256": "a4e237f2372faad5a5dd49e6e1e3c2b225dc86e671ce8922e35edcd28ecac2eb",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Mexico seeks US talks about suspected SpaceX debris",
+          "datePublished": "2026-11-26T20:31:50Z",
+          "dateModified": "2026-11-26T20:31:50Z",
+          "description": "Mexico concerned as SpaceX ramps up rocket launches from Starbase near border in Texas.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris"
+        }
+      ],
+      "source_excerpts": [
+        "Mexico concerned as SpaceX ramps up rocket launches from Starbase near border in Texas.",
+        "The Mexican government is seeking talks with aviation authorities in the United States about falling rocket debris following SpaceX launches in Texas."
+      ],
+      "story_number": 10
+    },
+    "205": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending",
+      "first_published": "2026-11-27T00:11:16Z",
+      "earliest_verified_report": "2026-11-27T00:11:16Z",
+      "response_sha256": "ffa089e7e1b278d5326629c688faaf7c77b291980dcc0bae6482f235ee597240",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Argentina bars Central Bank from printing money to fund government spending",
+          "datePublished": "2026-11-27T00:11:16Z",
+          "dateModified": "2026-11-27T00:13:15Z",
+          "description": "The South American country’s Senate also advances proposal to suspend primary elections ahead of 2027 presidential race.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Argentina bars Central Bank from printing money to fund government spending",
+          "uploadDate": "2026-11-27T00:11:16Z",
+          "description": "The South American country’s Senate also advances proposal to suspend primary elections ahead of 2027 presidential race."
+        }
+      ],
+      "source_excerpts": [
+        "The South American country’s Senate also advanced a proposal to suspend primary elections ahead of the 2027 presidential race.",
+        "Argentina’s legislature has pushed forward a series of bills that would implement changes sought by President Javier Milei, including barring the Central Bank from printing extra money for government expenses."
+      ],
+      "eligibility": "Final Chamber of Deputies approval; earlier Senate proceedings and policy proposals are context.",
+      "story_number": 11
+    },
+    "3": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test",
+      "first_published": "2026-11-26T22:51:55Z",
+      "earliest_verified_report": "2026-11-26T22:51:55Z",
+      "response_sha256": "a35dce72f8331a9e2a1df81ebc583c733439c1be15ddf3e2bf9660105f712d22",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
+          "datePublished": "2026-11-26T22:51:55Z",
+          "dateModified": "2026-11-26T22:51:55Z",
+          "description": "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
+          "mainEntityOfPage": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test"
+        }
+      ],
+      "source_excerpts": [
+        "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
+        "Navien Waly had been volunteering at her kids’ schools, helping out at bake sales and serving on graduation committees, for a decade when she received an email informing her that her presence was no longer welcome."
+      ],
+      "story_number": 12
+    },
+    "4": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted",
+      "first_published": "2026-11-26T22:06:54Z",
+      "earliest_verified_report": "2026-11-26T22:06:54Z",
+      "response_sha256": "2dc372d97debfbd53d1cec9a651e0d002a33c1a39f5d81a5441d7c08e7d11405",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Report: CIA tortured more people with waterboarding than US agency admitted",
+          "datePublished": "2026-11-26T22:06:54Z",
+          "dateModified": "2026-11-26T22:06:54Z",
+          "description": "A New York Times report lends credence to long-held belief that torture method was more widely used than acknowledged.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Report: CIA tortured more people with waterboarding than US agency admitted",
+          "uploadDate": "2026-11-26T22:06:54Z",
+          "description": "A New York Times report lends credence to long-held belief that torture method was more widely used than acknowledged."
+        }
+      ],
+      "source_excerpts": [
+        "A New York Times report lends credence to the long-held belief that the torture method was more widely used than acknowledged.",
+        "The New York Times has reported that the United States Central Intelligence Agency (CIA) may have waterboarded more people than it previously admitted."
+      ],
+      "story_number": 13
+    },
+    "31": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o",
+      "first_published": "2026-11-26T22:06:24.819Z",
+      "earliest_verified_report": "2026-11-26T22:06:24.819Z",
+      "response_sha256": "f99e41ba955486e9ad0b6301f42d7fa821cc0909e69640d2f13a3f0b42fe78e8",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "'Horrible spike' in flu warning as hospital admissions surge",
+          "datePublished": "2026-11-26T22:06:24.819Z",
+          "dateModified": "2026-11-27T00:20:10.978Z",
+          "description": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o"
+        }
+      ],
+      "source_excerpts": [
+        "A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.",
+        "The UK Health Security Agency (UKHSA) said hospital admission rates had soared by almost 80% over the last week to the highest at this time of year since before the Covid pandemic."
+      ],
+      "story_number": 14
+    },
+    "206": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l8ndqyqo",
+      "first_published": "2026-11-26T17:06:51.543Z",
+      "earliest_verified_report": "2026-11-26T13:03:29.690Z",
+      "response_sha256": "c69576ca28c0654b47cb6b2ebd281f7827594ffc1f9d1d1bc36a6a9d77124340",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Burnham says UK net migration now under 'sufficient' control",
+          "datePublished": "2026-11-26T17:06:51.543Z",
+          "dateModified": "2026-11-26T19:43:09.148Z",
+          "description": "It comes after annual net migration fell to 77,000 - the lowest level this century, excluding the coronavirus pandemic.",
+          "url": "https://www.bbc.co.uk/news/articles/ck792l8ndqyqo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/ck792l8ndqyqo"
+        }
+      ],
+      "source_excerpts": [
+        "Andy Burnham said he believes there is now a \"sufficient degree of control\" of net migration in the UK after it fell to 77,000 in the year to the end of June.",
+        "The prime minister said the country is \"getting into the position that the public has long wanted to see\" but added that there was more work to do."
+      ],
+      "eligibility": "New political remarks, already quoted in the 13:03 BBC report; the ONS data release is context.",
+      "earliest_report_url": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o",
+      "earlier_source_excerpt": "Prime Minister Andy Burnham said the figures showed there was now \"a sufficient degree of control\" over the migration system.",
+      "story_number": 15
+    },
+    "6": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/bangladesh-garment-workers-clash-with-police-over-low-wages",
+      "first_published": "2026-11-26T21:04:39Z",
+      "earliest_verified_report": "2026-11-26T21:04:39Z",
+      "response_sha256": "2d0d906e74d3cf11ec5f51ced547879786ccbd3b2e14885b41d98fa291f62b8a",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Bangladesh garment workers clash with police over low wages",
+          "uploadDate": "2026-11-26T21:04:39Z",
+          "description": "Bangladeshi garment workers clashed with police after a 36% minimum wage increase fell short of their demands."
+        }
+      ],
+      "source_excerpts": [
+        "Bangladeshi garment workers clashed with police a day after securing a 36% minimum wage increase that fell short of their demands. Labour rights groups are urging global fashion brands to pay suppliers more, so workers can earn a living wage."
+      ],
+      "story_number": 16
+    },
+    "11": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/peru-burns-more-than-10-tonnes-of-seized-drugs",
+      "first_published": "2026-11-26T19:44:05Z",
+      "earliest_verified_report": "2026-11-26T19:44:05Z",
+      "response_sha256": "76e15237208e0c6a2aa6882534a7f77707adcb3eaa6ddcde68339618e2b3ff55",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Peru burns more than 10 tonnes of seized drugs",
+          "uploadDate": "2026-11-26T19:44:05Z",
+          "description": "Peru began burning 10.7 tonnes of seized narcotics in its seventh and final drug disposal operation of 2026"
+        }
+      ],
+      "source_excerpts": [
+        "Peru began burning 10.7 tonnes of seized narcotics in its seventh and final drug disposal operation of 2026. Officials said the latest incineration brings the annual total destroyed to nearly 65 tonnes, including cocaine-based drugs, marijuana and ketamine."
+      ],
+      "story_number": 17
+    },
+    "23": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown",
+      "first_published": "2026-11-26T16:49:59Z",
+      "earliest_verified_report": "2026-11-26T16:49:59Z",
+      "response_sha256": "1d102a8adb85a60c34b5c28d0ce66c1a32f723fc1d5c09a26d5a43c20f498cde",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "How a teen’s death raises questions about Colombia’s security crackdown",
+          "datePublished": "2026-11-26T16:49:59Z",
+          "dateModified": "2026-11-26T16:49:59Z",
+          "description": "President Abelardo de la Espriella’s campaign against armed groups has resulted in accusations of extrajudicial killing.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown"
+        }
+      ],
+      "source_excerpts": [
+        "President Abelardo de la Espriella has pledged to crush criminal organisations. But has his campaign come at the expense of civilian safety?",
+        "Bogota, Colombia – On the afternoon of September 13, Marelvis Rodriguez said goodbye to her 18-year-old son for the last time."
+      ],
+      "story_number": 18
+    },
+    "2": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack",
+      "first_published": "2026-11-26T23:07:36Z",
+      "earliest_verified_report": "2026-11-26T23:07:36Z",
+      "response_sha256": "0d7e87b99266868fb196ab5dd5971cc87f60ef5c0d60141e2422ab1e6c0b5457",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
+          "datePublished": "2026-11-26T23:07:36Z",
+          "dateModified": "2026-11-26T23:07:36Z",
+          "description": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
+          "uploadDate": "2026-11-26T23:07:36Z",
+          "description": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order."
+        }
+      ],
+      "source_excerpts": [
+        "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
+        "Israeli settlers have smashed the foundations of two homes belonging to a Palestinian family in the occupied West Bank after attacks stopped the family from returning."
+      ],
+      "story_number": 19
+    },
+    "12": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again",
+      "first_published": "2026-11-26T19:19:12Z",
+      "earliest_verified_report": "2026-11-26T19:19:12Z",
+      "response_sha256": "e1d577d06aeb14807678caebadf49ccd137a6846b317060484cd28619e4d981c",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Why are winter rains forcing Palestinians in Gaza to flee again?",
+          "datePublished": "2026-11-26T19:19:12Z",
+          "dateModified": "2026-11-26T19:19:45Z",
+          "description": "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Why are winter rains forcing Palestinians in Gaza to flee again?",
+          "uploadDate": "2026-11-26T19:19:12Z",
+          "description": "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable."
+        }
+      ],
+      "source_excerpts": [
+        "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable.",
+        "When heavy rain swept through az-Zawayda in central Gaza in early November, water rushed into Jaber al-Kaseeh’s tent, soaking his family’s mattresses and spoiling their food."
+      ],
+      "story_number": 20
+    },
+    "21": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/syrian-children-continue-learning-amid-the-ruins-of-war-in-idlib",
+      "first_published": "2026-11-26T17:32:21Z",
+      "earliest_verified_report": "2026-11-26T17:32:21Z",
+      "response_sha256": "e2bd4f788ebe41e6a13a93885fe136bd5e48ccbf29c3df6d2939412c23e0e7c9",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Syrian children continue learning amid the ruins of war in Idlib",
+          "uploadDate": "2026-11-26T17:32:21Z",
+          "description": "Syria reopened a semi destroyed school in Idlib province"
+        }
+      ],
+      "source_excerpts": [
+        "Syrian children continue learning amid the ruins of war in Idlib",
+        "Syria reopened a semi destroyed school in Idlib province, students are continuing their education despite some classrooms having no doors or windows.  The school was damaged by the fighting that took place during the Syrian civil war."
+      ],
+      "story_number": 21
+    },
+    "1": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag",
+      "first_published": "2026-11-26T23:37:17Z",
+      "earliest_verified_report": "2026-11-26T23:37:17Z",
+      "response_sha256": "98af3a745a45923718ebfccb94e385b01bad7d7e1b24c29f02baefd5569fccdd",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Georgian police clash with Turkiye’s Besiktas fans over Palestinian flag",
+          "datePublished": "2026-11-26T23:37:17Z",
+          "dateModified": "2026-11-26T23:37:17Z",
+          "description": "Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after confrontation between fans and police.",
+          "mainEntityOfPage": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag"
+        }
+      ],
+      "source_excerpts": [
+        "Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after confrontation between fans and police in Georgia.",
+        "Georgian police have clashed with fans of Turkiye’s Besiktas after they unfurled a Palestinian flag during a Europa League game against Israel’s Hapoel Beer-Sheva."
+      ],
+      "story_number": 22
+    },
+    "109": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
+      "first_published": "2026-11-26T14:44:26.103Z",
+      "earliest_verified_report": "2026-11-26T14:44:26.103Z",
+      "response_sha256": "73d3dcfa655b6c8b1221efd1782d6a64382b76f42fb39500505f2328c5e96ecb",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
+          "datePublished": "2026-11-26T14:44:26.103Z",
+          "dateModified": "2026-11-26T14:44:26.103Z",
+          "description": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o"
+        }
+      ],
+      "source_excerpts": [
+        "Gérard Depardieu has faced a series of allegations in recent years on film sets and elsewhere",
+        "French film actor Gérard Depardieu is to stand trial for the alleged rape of actress Charlotte Arnould, a Paris appeals court has confirmed."
+      ],
+      "story_number": 23
+    },
+    "202": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c670278qk879o",
+      "first_published": "2026-11-27T01:35:11.441Z",
+      "earliest_verified_report": "2026-11-27T01:35:11.441Z",
+      "response_sha256": "a167c6ea4b8a486af1e45028b8fe2c8def409e40a784ed488b453ead6be847c2",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "New Zealand: Ruling coalition loses parliamentary majority",
+          "datePublished": "2026-11-27T01:35:11.441Z",
+          "dateModified": "2026-11-27T02:22:37.757Z",
+          "description": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern.",
+          "url": "https://www.bbc.co.uk/news/articles/c670278qk879o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c670278qk879o"
+        }
+      ],
+      "source_excerpts": [
+        "If the ruling bloc cannot reach a deal, the country may have to go back to the polls",
+        "New Zealand's ruling coalition has fallen short of a parliamentary majority by one seat, following a campaign shaped by a sluggish economy and disillusioned voters."
+      ],
+      "eligibility": "Friday final official election tally; 7 November vote is context.",
+      "story_number": 24
+    },
+    "176": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o",
+      "first_published": "2026-11-26T18:22:28.035Z",
+      "earliest_verified_report": "2026-11-26T18:22:28.035Z",
+      "response_sha256": "b10d315437705d6cd595b864d2d95bc2443ae40136dc5c09f8c3fdaa198a680b",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Second court defeat for Trump's deep-sea mining ambitions",
+          "datePublished": "2026-11-26T18:22:28.035Z",
+          "dateModified": "2026-11-26T18:22:28.035Z",
+          "description": "Second judge rules against Trump administration's plans to lease areas of ocean floor and survey for mining.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o"
+        }
+      ],
+      "source_excerpts": [
+        "Campaigners worried the mining could impact sea turtles in the area ",
+        "The Trump administration's plans to begin deep-sea mining in the Pacific have hit a second legal setback after a federal judge ruled plans to lease areas of sea-floor off the Northern Mariana Islands violated the Endangered Species Act (ESA)."
+      ],
+      "story_number": 25
+    },
+    "17": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation",
+      "first_published": "2026-11-26T18:27:27Z",
+      "earliest_verified_report": "2026-11-26T18:27:27Z",
+      "response_sha256": "1f786dcebd68fb5c4030eb25bdedb31ead40e07777d8bbf481d98b403fe37180",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Trump calls GDP data released before midterms ‘fake’, demands investigation",
+          "datePublished": "2026-11-26T18:27:27Z",
+          "dateModified": "2026-11-26T18:27:27Z",
+          "description": "President says it was a deliberate decision to release ‘fake’ growth numbers before US midterm elections.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation"
+        }
+      ],
+      "source_excerpts": [
+        "President says it was a deliberate decision to release ‘fake’ growth numbers before US midterm elections.",
+        "United States President Donald Trump has accused his Department of Commerce of purposely issuing incorrect economic growth figures before the midterm elections and says he wants to launch an investigation."
+      ],
+      "story_number": 26
+    },
+    "10": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child",
+      "first_published": "2026-11-26T20:19:22Z",
+      "earliest_verified_report": "2026-11-26T20:19:22Z",
+      "response_sha256": "7fbaed35c2677a074ab53234f61db7ed4e769da879c799a6a8d36e0393a5eef4",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Musk pledges two SpaceX shares for every US child",
+          "datePublished": "2026-11-26T20:19:22Z",
+          "dateModified": "2026-11-26T20:19:22Z",
+          "description": "US children would receive one share from SpaceX and one from him personally, Musk said.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child"
+        }
+      ],
+      "source_excerpts": [
+        "US children would receive one share from SpaceX and one from him personally, Musk said.",
+        "Elon Musk plans to gift every child in the United States two SpaceX shares, as he attempts to build public support for his satellite and artifical intelligence businesses during a period of intense public and political scrutiny of the technology sector."
+      ],
+      "story_number": 27
+    },
+    "14": {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/behind-the-doors-of-psychiatric-institutions-patient-care-turns-into-abuse",
+      "first_published": "2026-11-26T19:07:44Z",
+      "earliest_verified_report": "2026-11-26T19:07:44Z",
+      "response_sha256": "c3a178470d475b1175042de468f4d03426933ed3d8292dad9b34082016c58d23",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Psychiatric care under scrutiny after abuse scandals in Croatia and Bosnia",
+          "datePublished": "2026-11-26T19:07:44Z",
+          "dateModified": "2026-11-26T19:07:44Z",
+          "description": "Persistent failures in psychiatric care have been exposed, including staff shortages, poor training and weak oversight.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/behind-the-doors-of-psychiatric-institutions-patient-care-turns-into-abuse"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Psychiatric care under scrutiny after abuse scandals in Croatia and Bosnia",
+          "uploadDate": "2026-11-26T19:07:44Z",
+          "description": "Persistent failures in psychiatric care have been exposed, including staff shortages, poor training and weak oversight."
+        }
+      ],
+      "source_excerpts": [
+        "Persistent failures in psychiatric care have been exposed, including staff shortages, inadequate training and weak oversight.",
+        "Thousands gathered in Zagreb’s Ban Josip Jelacic Square on Saturday, carrying white pillows marked with bloody handprints."
+      ],
+      "story_number": 28
+    },
+    "26": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo",
+      "first_published": "2026-11-26T18:18:43.967Z",
+      "earliest_verified_report": "2026-11-26T18:18:43.967Z",
+      "response_sha256": "2f50cdfa4fc1953ade913f5803693f679729d3092ed5ec0574499d0babf72e8e",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Huntingdon train knifeman guilty of trying to murder 14 people",
+          "datePublished": "2026-11-26T18:18:43.967Z",
+          "dateModified": "2026-11-26T19:00:33.498Z",
+          "description": "Anthony Williams, 33, is convicted of 10 attacks on a train and four in Peterborough and London.",
+          "url": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo"
+        }
+      ],
+      "source_excerpts": [
+        "Anthony Williams, 33, will be sentenced across two days in February",
+        "A knifeman has been found guilty of attempting to murder 14 people, including 10 on board a train to London."
+      ],
+      "story_number": 29
+    },
+    "32": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
+      "first_published": "2026-11-26T23:17:12.619Z",
+      "earliest_verified_report": "2026-11-26T23:17:12.619Z",
+      "response_sha256": "80701c11a5dbdc69883161b59d6a1c39a2736151f7443f28f602eb8db5052e25",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "UK to pay 'participation' fee to deliver EU deals",
+          "datePublished": "2026-11-26T23:17:12.619Z",
+          "dateModified": "2026-11-26T23:17:12.619Z",
+          "description": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
+          "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/ck2057x387ego"
+        }
+      ],
+      "source_excerpts": [
+        "The UK has agreed the deals in a bit to cut red tape for British companies",
+        "The UK will pay a \"participation fee\" to the EU as part of the deals agreed by Andy Burnham, according to legal documents."
+      ],
+      "story_number": 30
+    },
+    "34": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o",
+      "first_published": "2026-11-26T16:05:35.461Z",
+      "earliest_verified_report": "2026-11-26T16:05:35.461Z",
+      "response_sha256": "d26200020c33b93f7ab75e334a1d90b5bb19bbae19a0508c5165b0c2ce2c7fdd",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Nearly 100 Labour MPs including ministerial aides oppose Rosebank oil field",
+          "datePublished": "2026-11-26T16:05:35.461Z",
+          "dateModified": "2026-11-26T16:29:54.565Z",
+          "description": "Energy Secretary Miatta Fahnbulleh is due to make a decision on whether to give the go-ahead for drilling in the oil field off the north-west coast of Shetland within weeks.",
+          "url": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o"
+        }
+      ],
+      "source_excerpts": [
+        "Ministerial aides are among nearly 100 Labour MPs who have signed a letter to the prime minister to express their opposition to the Rosebank oil field.",
+        "The government could also face resignations from junior ranks if the project goes ahead, the BBC has been told."
+      ],
+      "story_number": 31
+    },
+    "47": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6808dv4e817o",
+      "first_published": "2026-11-26T15:46:08.176Z",
+      "earliest_verified_report": "2026-11-26T15:46:08.176Z",
+      "response_sha256": "df87e43caa53cfd30d24a8c95adfb63bc00e13c48098802ea4b19057c340706d",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Mandelson kept lobby firm shares for months as US ambassador despite conflict of interest fears, documents show",
+          "datePublished": "2026-11-26T15:46:08.176Z",
+          "dateModified": "2026-11-26T18:22:31.751Z",
+          "description": "The peer was sacked as ambassador last year over his relationship with the convicted sex offender Jeffrey Epstein.",
+          "url": "https://www.bbc.co.uk/news/articles/c6808dv4e817o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c6808dv4e817o"
+        }
+      ],
+      "source_excerpts": [
+        "Lord Mandelson still held shares in his lobbying company eight months after becoming US ambassador, despite government concens about conflicts of interest, newly released documents show.",
+        "The peer was sacked as ambassador last year by Sir Keir Starmer following revelations about the extent of his relationship with the late convicted sex offender Jeffrey Epstein."
+      ],
+      "story_number": 32
+    },
+    "48": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o",
+      "first_published": "2026-11-26T14:53:37.003Z",
+      "earliest_verified_report": "2026-11-26T14:53:37.003Z",
+      "response_sha256": "328d05ae9a4612cc60c87068e323bd7d409137586fb8ce36820d06d591938461",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Tommy Robinson charged with failing to give phone Pin to police at Heathrow airport",
+          "datePublished": "2026-11-26T14:53:37.003Z",
+          "dateModified": "2026-11-26T14:53:37.003Z",
+          "description": "Robinson, whose real name is Stephen Yaxley-Lennon, is due to appear at Westminster Magistrates' Court on 14 December.",
+          "url": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o"
+        }
+      ],
+      "source_excerpts": [
+        "Far-right activist Tommy Robinson has been charged with failing to provide his phone's pin code to police at Heathrow Airport. ",
+        "The alleged incident happened when Robinson, whose real name is Stephen Yaxley-Lennon, was detained after returning to the UK from Russia via Turkey on 13 June this year."
+      ],
+      "story_number": 33
+    },
+    "133": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
+      "first_published": "2026-11-27T00:02:19.233Z",
+      "earliest_verified_report": "2026-11-27T00:02:19.233Z",
+      "response_sha256": "6f66d3766b948e22a5029c4148e23a59631f0c23b4f527474cbc2c5f8299f4b7",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Why there's a shortage of lift and escalator mechanics",
+          "datePublished": "2026-11-27T00:02:19.233Z",
+          "dateModified": "2026-11-27T00:02:19.233Z",
+          "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo"
+        }
+      ],
+      "source_excerpts": [
+        "Jim Lembesis has been working on elevators in Chicago for 47 years",
+        "Some of them are angry. Nerves are frayed. Many of them are just relieved that he's here."
+      ],
+      "story_number": 34
+    },
+    "134": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo",
+      "first_published": "2026-11-26T12:03:49.220Z",
+      "earliest_verified_report": "2026-11-26T12:03:49.220Z",
+      "response_sha256": "8c771101f4723f8ed376f78424b04a831709b0d147c29254199afdcb465585d9",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "New boss appointed to lead Travelodge after boss quit in August",
+          "datePublished": "2026-11-26T12:03:49.220Z",
+          "dateModified": "2026-11-26T12:03:49.220Z",
+          "description": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo"
+        }
+      ],
+      "source_excerpts": [
+        "Peter Krueger will lead Travelodge after a turbulent few months",
+        "Travelodge has appointed a former Tui executive to become its new boss from the start of December."
+      ],
+      "story_number": 35
+    },
+    "213": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo",
+      "first_published": "2026-11-26T13:40:46.825Z",
+      "earliest_verified_report": "2026-11-26T13:40:46.825Z",
+      "response_sha256": "d9e3a5bc71c71cb1f0ec1a5b302d5e9f1e102c9e8338a90e9e59f25ee490068a",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Is Poundland's US owner to blame for its collapse?",
+          "datePublished": "2026-11-26T13:40:46.825Z",
+          "dateModified": "2026-11-26T13:40:46.825Z",
+          "description": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
+          "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo"
+        }
+      ],
+      "source_excerpts": [
+        "The number one target is US-based Gordon Brothers who bought the discount chain for £1 and have taken nearly £20m out of the business already.",
+        "Gordon Brothers stand to get paid back a further £22.5m, as their share of an existing £30m loan is set to be one of the first debts that the administrators will have to pay out of the proceeds of any sale of the business in whole or in part."
+      ],
+      "eligibility": "New Simon Jack ownership analysis; earlier Poundland collapse is context.",
+      "story_number": 36
+    },
+    "210": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y108evd7qo",
+      "first_published": "2026-11-26T14:28:15.260Z",
+      "earliest_verified_report": "2026-11-26T14:28:15.260Z",
+      "response_sha256": "fc3016128527e956a3cb6e3dac709a0cb03fc06c62c84db5fa4fc604a24868dc",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Chief medical officer Gregor Smith resigns on mental health grounds",
+          "datePublished": "2026-11-26T14:28:15.260Z",
+          "dateModified": "2026-11-26T18:14:18.969Z",
+          "description": "Sir Gregor Smith said he was unable to continue with the \"exceptional challenges\" his role demands.",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y108evd7qo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cm5y108evd7qo"
+        }
+      ],
+      "source_excerpts": [
+        "Gregor Smith has been Scotland's chief medical officer since December 2020",
+        "Scotland's chief medical officer, Sir Gregor Smith, has resigned on mental health grounds."
+      ],
+      "eligibility": "New resignation and interim appointment; earlier NHS controversy is context.",
+      "story_number": 37
+    },
+    "131": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo",
+      "first_published": "2026-11-26T14:00:20.672Z",
+      "earliest_verified_report": "2026-11-26T14:00:20.672Z",
+      "response_sha256": "f0125c885d0ddc45b32df3e1a09520249879f06d9d1e961772cbeb8aa4ec41e8",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Millions of people to see average monthly mortgage payments rise by £100",
+          "datePublished": "2026-11-26T14:00:20.672Z",
+          "dateModified": "2026-11-26T14:00:20.672Z",
+          "description": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
+          "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo"
+        }
+      ],
+      "source_excerpts": [
+        "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.",
+        "About 6.5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals."
+      ],
+      "story_number": 38
+    },
+    "175": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo",
+      "first_published": "2026-11-26T22:54:18.792Z",
+      "earliest_verified_report": "2026-11-26T22:54:18.792Z",
+      "response_sha256": "2c672b85b99a074694636a735b64d64cd5b39409c1c13058784e3957553f5ad2",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Floating nature islands installed in Glasgow parks as Games legacy",
+          "datePublished": "2026-11-26T22:54:18.792Z",
+          "dateModified": "2026-11-26T22:54:18.792Z",
+          "description": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo"
+        }
+      ],
+      "source_excerpts": [
+        "Volunteers from local communities have been involved in setting out the plants",
+        "Floating islands are being installed on ponds in five of Glasgow's parks as part of the 2026 Commonwealth Games legacy."
+      ],
+      "story_number": 39
+    },
+    "130": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+      "first_published": "2026-11-26T23:08:12.808Z",
+      "earliest_verified_report": "2026-11-26T23:08:12.808Z",
+      "response_sha256": "b360ad3e7b9e954d4f76ac3386ede03706202d51d191d2962a8dda94aa2541a4",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
+          "datePublished": "2026-11-26T23:08:12.808Z",
+          "dateModified": "2026-11-26T23:08:12.808Z",
+          "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+          "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo"
+        }
+      ],
+      "source_excerpts": [
+        "Trump boosts Nvidia boss return but are US politicians on board?",
+        "Jensen Huang's extraordinary return as Nvidia's boss rocked not only its shares in New York but also sent shockwaves through the artificial intelligence (AI) industry around the world."
+      ],
+      "story_number": 40
+    },
+    "214": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwj3klxj10edo",
+      "first_published": "2026-11-26T18:54:27.540Z",
+      "earliest_verified_report": "2026-11-26T18:54:27.540Z",
+      "response_sha256": "d0ad4dd5957351319e47f70629f28447dac536290bd2c22f1d2e64c3fb355683",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Tyson Fury vs Anthony Joshua: Paris Fury clarifies fighter did not have schizophrenia diagnosis",
+          "datePublished": "2026-11-26T18:54:27.540Z",
+          "dateModified": "2026-11-26T21:25:00.572Z",
+          "description": "Paris Fury, the wife of Tyson Fury, says the boxer has never received a diagnosis of schizophrenia.",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwj3klxj10edo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/boxing/articles/cwj3klxj10edo"
+        }
+      ],
+      "source_excerpts": [
+        "Tyson Fury revealed his schizophrenia diagnosis in a new Netflix documentary ",
+        "Paris Fury, the wife of Tyson Fury, says the boxer has never received a diagnosis of schizophrenia."
+      ],
+      "eligibility": "New family clarification and Netflix correction; prior documentary promotion is context.",
+      "story_number": 41
+    },
+    "203": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o",
+      "first_published": "2026-11-27T00:13:11.085Z",
+      "earliest_verified_report": "2026-11-27T00:13:11.085Z",
+      "response_sha256": "2c8e7b867736150a696dd3303d2ac0fd68a3e6e90bd8fbc39a6a032c9ca8a581",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Sandpapergate: Cricket Australia outlines terms of reference for independent hearing into scandal",
+          "datePublished": "2026-11-27T00:13:11.085Z",
+          "dateModified": "2026-11-27T00:43:03.145Z",
+          "description": "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o"
+        }
+      ],
+      "source_excerpts": [
+        "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
+        "The terms of reference for the independent forum have been published and the scope will include \"ball-management practices in the Australian men's team during the 2017–18 season\", which includes the Ashes series Australia won 4-0."
+      ],
+      "eligibility": "Newly published inquiry terms include the Ashes; the 2018 matches are context.",
+      "story_number": 42
+    },
+    "55": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo",
+      "first_published": "2026-11-26T15:05:58.356Z",
+      "earliest_verified_report": "2026-11-26T15:05:58.356Z",
+      "response_sha256": "64c53c4acd2f3f87cbc56075e6014ee65225be808fe22115dd823c75c8a6e8fa",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Davis Cup Finals 2026: Great Britain beat Germany to reach semi-finals",
+          "datePublished": "2026-11-26T15:05:58.356Z",
+          "dateModified": "2026-11-26T17:20:42.361Z",
+          "description": "Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a decisive doubles tie against Germany in Bologna.",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo"
+        }
+      ],
+      "source_excerpts": [
+        "Highlights: Skupski and Patten win thrilling doubles match to seal Davis Cup win",
+        "Great Britain advanced to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski won a decisive doubles tie against third seeds Germany in Bologna."
+      ],
+      "story_number": 43
+    },
+    "56": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o",
+      "first_published": "2026-11-26T17:12:45.893Z",
+      "earliest_verified_report": "2026-11-26T17:12:45.893Z",
+      "response_sha256": "49b156997312b4aee46af311b02f39ed382ab8d7c81f71c0199551b49b4dd8ae",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Laura Freigang: Germany forward banned for missing drugs tests",
+          "datePublished": "2026-11-26T17:12:45.893Z",
+          "dateModified": "2026-11-26T17:12:45.893Z",
+          "description": "Germany international Laura Freigang is suspended from football for 16 months over issues relating to three drugs tests.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o"
+        }
+      ],
+      "source_excerpts": [
+        "Laura Freigang has scored 17 goals in 45 appearances for Germany",
+        "Germany international Laura Freigang has been suspended from football for 16 months over issues with three drugs tests."
+      ],
+      "story_number": 44
+    },
+    "53": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo",
+      "first_published": "2026-11-26T21:20:37.750Z",
+      "earliest_verified_report": "2026-11-26T21:20:37.750Z",
+      "response_sha256": "82fc5f41cac5b974d770471938f4786d79ae0e83aead34561320c4017f3d3d10",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "No post-match drug testing in South Africa v New Zealand series",
+          "datePublished": "2026-11-26T21:20:37.750Z",
+          "dateModified": "2026-11-26T21:20:37.750Z",
+          "description": "No post-match samples was taken from South Africa and New Zealand players during their four-Test series earlier this year.",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo"
+        }
+      ],
+      "source_excerpts": [
+        "The Springboks and All Blacks played three Tests in South Africa before a fourth in the American city of Baltimore",
+        "South Africa and New Zealand players were not subjected to a single post-match drugs test by anti-doping authorities when they contested this year's Rugby's Greatest Rivalry series."
+      ],
+      "story_number": 45
+    },
+    "70": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o",
+      "first_published": "2026-11-26T15:58:38.806Z",
+      "earliest_verified_report": "2026-11-26T15:58:38.806Z",
+      "response_sha256": "a6926cac15c6eaeea06c2185e540610d4a8b69f42069ea16021d63c0dad7d614",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Boston marathon: Aaron Beggs from Northern Ireland wins fair play award for helping fellow runner finish",
+          "datePublished": "2026-11-26T15:58:38.806Z",
+          "dateModified": "2026-11-26T15:58:38.806Z",
+          "description": "Northern Ireland's Aaron Beggs is one of two runners awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the Boston Marathon.",
+          "url": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o"
+        }
+      ],
+      "source_excerpts": [
+        "Robson De Oliveira and Aaron Beggs stopped to help carry an exhausted Ajay Haridasse over the finish line",
+        "Northern Ireland's Aaron Beggs is one of two runners who have been awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the Boston Marathon."
+      ],
+      "story_number": 46
+    },
+    "80": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o",
+      "first_published": "2026-11-26T18:00:31.606Z",
+      "earliest_verified_report": "2026-11-26T18:00:31.606Z",
+      "response_sha256": "37de90b63d82f922cfeffe72482d2eab0a1bfdf94a0d0ff44bf3eb3dcd7887e9",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Dominic Calvert-Lewin: Leeds United striker signs new contract until 2029",
+          "datePublished": "2026-11-26T18:00:31.606Z",
+          "dateModified": "2026-11-26T18:00:31.606Z",
+          "description": "England international Dominic Calvert-Lewin signs a new contract to stay with Leeds United until 2029.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o"
+        }
+      ],
+      "source_excerpts": [
+        "Calvert-Lewin joined Leeds United in 2025 after nine years at Everton",
+        "Dominic Calvert-Lewin has signed a new contract to stay with Leeds United until 2029."
+      ],
+      "story_number": 47
+    },
+    "30": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c6evr2y40v0jo",
+      "first_published": "2026-11-26T23:03:16.831Z",
+      "earliest_verified_report": "2026-11-26T23:03:16.831Z",
+      "response_sha256": "8bc46b943348f6b72124666158d8c08b71239534f51d4eb6984d09462556058c",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Hong Kong fire: I found my dad's watch in the ashes of Wang Fuk Court blaze",
+          "uploadDate": "2026-11-26T23:03:16.831Z",
+          "description": "The city marks a year since a huge blaze tore through seven apartment blocks, killing 168 people."
+        }
+      ],
+      "source_excerpts": [
+        "Mr So's parents, both in their 80s, were among the 168 people killed in last year's Hong Kong tower-block blaze - the deadliest the city had seen in decades.",
+        "Their building was the first of the Wang Fuk Court complex to catch fire, and their bodies were burned beyond recognition."
+      ],
+      "story_number": 48
+    },
+    "207": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/weather/videos/c6y0xq8y757ko",
+      "first_published": "2026-11-27T00:09:30.576Z",
+      "earliest_verified_report": "2026-11-27T00:09:30.576Z",
+      "response_sha256": "06888b1bb50c1854a8fe3f257eeef63f982f88a387b4ccff0760399fcfb5b599",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Inside the control room feeding your weather app",
+          "uploadDate": "2026-11-27T00:09:30.576Z",
+          "description": "BBC Weather's Matt Taylor takes us on a tour of the Met Office control room."
+        }
+      ],
+      "source_excerpts": [
+        "Inside the control room feeding your weather app. Video, 00:00:51Inside the control room feeding your weather app",
+        "Up Next. How does fog form? Video, 00:00:34How does fog form?"
+      ],
+      "eligibility": "Newly uploaded tour of the Met Office forecasting control room.",
+      "story_number": 49
+    },
+    "60": {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo",
+      "first_published": "2026-11-26T11:45:31.770Z",
+      "earliest_verified_report": "2026-11-26T11:45:31.770Z",
+      "response_sha256": "25035ebc74b0f06f247fe2ddde58f79cd792ec44b77cf5bf842703f10a4fd6ab",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Golf: Nick Faldo urges LIV stars to 'chip in' for unpaid firms",
+          "datePublished": "2026-11-26T11:45:31.770Z",
+          "dateModified": "2026-11-26T11:45:31.770Z",
+          "description": "The six-time major winner calls on those who benefited financially from LIV Golf to help small businesses still owed money by the tour.",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo"
+        }
+      ],
+      "source_excerpts": [
+        "Sir Nick Faldo has suggested, external those who financially benefited from LIV Golf should \"chip in and take care of\" businesses owed money by the Saudi-backed tour.",
+        "His comments have been welcomed by UK companies still waiting to be paid."
+      ],
+      "story_number": 50
+    }
+  },
+  "original_50_page_rechecks": {
+    "1": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
+      "response_sha256": "74fc34462e3aae2f87d438f346942f43440b173a8ae7158a73d47c1f13e3b099",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "datePublished": "2026-11-26T16:32:31Z",
+          "dateModified": "2026-11-27T01:39:14Z",
+          "description": "Iran has strongly denied any involvement in the fatal incident.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "uploadDate": "2026-11-26T16:32:31Z",
+          "description": "Iran has strongly denied any involvement in the fatal incident."
+        }
+      ],
+      "source_excerpts": [
+        "Iran has strongly denied any involvement in the fatal incident.",
+        "Two Italians have died from their injuries in Kuwait, after being hit by falling debris as authorities said they tried to intercept incoming Iranian drones."
+      ]
+    },
+    "2": {
+      "url": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o",
+      "response_sha256": "512003f6a04a6e13c587897c1ef2499e655865f76a7bd68f884bfbcc7bf2b54e",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": " Lenacapavir: Uganda and Zambia lead rollout of low-cost HIV prevention jab",
+          "datePublished": "2026-11-26T11:00:39.273Z",
+          "dateModified": "2026-11-26T11:00:39.273Z",
+          "description": "Lenacapavir, administered as an injection twice a year, is nearly 100% effective at preventing HIV infection. ",
+          "url": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o"
+        }
+      ],
+      "source_excerpts": [
+        "Uganda is set to receive its first supplies of a cheaper version of a ground-breaking injection to prevent HIV, raising hopes of expanding access to the drug across Africa, where the burden of the disease remains highest.",
+        "The first global shipment of the generic drug, known as lenacapavir, arrived in Zambia on Wednesday, with deliveries to Uganda expected in the coming days, the Global Fund has said."
+      ]
+    },
+    "3": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
+      "response_sha256": "ca80287c681ce20f64b21b855a24cb447cbb34eaf6b03872127f686c79e7bff1",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Guinea-Bissau military leaders delay presidential election until 2028",
+          "datePublished": "2026-11-26T18:07:18Z",
+          "dateModified": "2026-11-26T19:24:37Z",
+          "description": "Military leaders say presidential and legislative poll scheduled for December 6 will now take place in November 2028.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years"
+        }
+      ],
+      "source_excerpts": [
+        "Military leaders say presidential and legislative poll scheduled for December 6 will now take place in November 2028.",
+        "Guinea-Bissau’s military leaders have delayed next month’s presidential and legislative election by two years, pushing back a vote that was meant to return the country to civilian rule."
+      ]
+    },
+    "4": {
+      "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+      "response_sha256": "7b548546fa699ebd60ec901d696231f0b4203817bdba50e0939b5687a4fea71f",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "EU leaders struggle to agree on long-term budget, $49bn Ukraine loan",
+          "datePublished": "2026-11-26T17:53:44Z",
+          "dateModified": "2026-11-26T19:42:31Z",
+          "description": "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine"
+        }
+      ],
+      "source_excerpts": [
+        "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034 as well as a new loan for Ukraine.",
+        "European Union leaders are struggling to reach a deal on the bloc’s nearly $1.76 trillion budget proposal for 2028 to 2034 and agree a new $49bn loan to help Ukraine meet its economic and military needs next year."
+      ]
+    },
+    "5": {
+      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
+      "response_sha256": "c540318d273c7688995edc9181baa56670060e774395db719a407c5846aa002f",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough",
+          "datePublished": "2026-11-26T22:41:45.763Z",
+          "dateModified": "2026-11-26T22:49:27.808Z",
+          "description": "Ukraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+        }
+      ],
+      "source_excerpts": [
+        "Watch: Zelensky questions \"strange'\" Trump-Putin friendship in BBC interview",
+        "Volodymyr Zelensky has voiced deep frustration with the US, saying that delays in delivering vital anti-ballistic missiles are costing Ukrainian lives and complaining that the US is not pushing Russia hard enough during peace talks."
+      ]
+    },
+    "6": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+      "response_sha256": "ddb19772d7006ebd3c8ad7311a6889d613b132a30a349f7ae7e7c5a7c0bc05b2",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+          "datePublished": "2026-11-26T20:34:34Z",
+          "dateModified": "2026-11-26T20:48:28Z",
+          "description": "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+          "uploadDate": "2026-11-26T20:34:34Z",
+          "description": "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says."
+        }
+      ],
+      "source_excerpts": [
+        "The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says.",
+        "An aerial projectile has hit an oil refinery in Saudi Arabia’s city of Jazan, killing one worker and injuring several other people, according to the country’s Ministry of Energy."
+      ]
+    },
+    "7": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship",
+      "response_sha256": "b323376983c926fb23cd67b61e998b00f2bef63eca6f8e34e9de47c6f90b308c",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Judge strikes down Trump’s latest restrictions on US birthright citizenship",
+          "datePublished": "2026-11-26T19:09:39Z",
+          "dateModified": "2026-11-26T19:09:39Z",
+          "description": "After a Supreme Court ruling against it, the Trump administration had tried a narrower set of restrictions.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship"
+        }
+      ],
+      "source_excerpts": [
+        "After a Supreme Court ruling against it, the Trump administration had tried a narrower set of restrictions.",
+        "A United States federal judge has blocked an attempt by President Donald Trump’s administration to deny birthright citizenship to certain categories of US-born children whose parents it argued were not subject to US jurisdiction."
+      ]
+    },
+    "8": {
+      "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo",
+      "response_sha256": "51d7a736c7aa508d4aebb206c8ad867f5f82786b17766b1cb054c65b0c2ea822",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Nine injured, three critically, after Bangkok oil refinery explosion",
+          "datePublished": "2026-11-26T10:31:19.014Z",
+          "dateModified": "2026-11-26T16:21:19.308Z",
+          "description": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
+          "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo"
+        }
+      ],
+      "source_excerpts": [
+        "Watch: Fire and smoke billows out of refinery owned by energy company Bangchak Corporation",
+        "Nine people have been injured after an explosion at an oil refinery in Bangkok, authorities have said. "
+      ]
+    },
+    "9": {
+      "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o",
+      "response_sha256": "a9721b410420ba2fac21158885ba8701bc87abfa36b5fdeb95bb2e1ceb2d54d1",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+          "datePublished": "2026-11-26T12:16:06.701Z",
+          "dateModified": "2026-11-26T12:16:06.701Z",
+          "description": "Officials say the man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
+          "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o"
+        }
+      ],
+      "source_excerpts": [
+        "Egyptian authorities have arrested a man accused of causing a tanker crash and massive fire that killed 31 people on a busy Cairo highway.",
+        "The public prosecutor's office said the motorist had confessed to driving at 110km/h (68mph) along a section of ring road, to the north of the old city centre, and clipping the tanker with the side of his car as he changed lanes."
+      ]
+    },
+    "10": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris",
+      "response_sha256": "a4e237f2372faad5a5dd49e6e1e3c2b225dc86e671ce8922e35edcd28ecac2eb",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Mexico seeks US talks about suspected SpaceX debris",
+          "datePublished": "2026-11-26T20:31:50Z",
+          "dateModified": "2026-11-26T20:31:50Z",
+          "description": "Mexico concerned as SpaceX ramps up rocket launches from Starbase near border in Texas.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris"
+        }
+      ],
+      "source_excerpts": [
+        "Mexico concerned as SpaceX ramps up rocket launches from Starbase near border in Texas.",
+        "The Mexican government is seeking talks with aviation authorities in the United States about falling rocket debris following SpaceX launches in Texas."
+      ]
+    },
+    "11": {
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo",
+      "response_sha256": "10ff56ffb59a53bfbc75c1ad949f3bd519374955958c48e50c447e0a9cfa8ce4",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+          "datePublished": "2026-11-26T10:14:08.424Z",
+          "dateModified": "2026-11-26T10:14:08.424Z",
+          "description": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo"
+        }
+      ],
+      "source_excerpts": [
+        "Dozens of Palestinians have been killed in Gaza in near daily air strikes over the past month",
+        "A Hamas political official and his wife were among eight Palestinians killed in three Israeli air strikes across the Gaza Strip on Thursday."
+      ]
+    },
+    "12": {
+      "url": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test",
+      "response_sha256": "a35dce72f8331a9e2a1df81ebc583c733439c1be15ddf3e2bf9660105f712d22",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
+          "datePublished": "2026-11-26T22:51:55Z",
+          "dateModified": "2026-11-26T22:51:55Z",
+          "description": "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
+          "mainEntityOfPage": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test"
+        }
+      ],
+      "source_excerpts": [
+        "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
+        "Navien Waly had been volunteering at her kids’ schools, helping out at bake sales and serving on graduation committees, for a decade when she received an email informing her that her presence was no longer welcome."
+      ]
+    },
+    "13": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted",
+      "response_sha256": "2dc372d97debfbd53d1cec9a651e0d002a33c1a39f5d81a5441d7c08e7d11405",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Report: CIA tortured more people with waterboarding than US agency admitted",
+          "datePublished": "2026-11-26T22:06:54Z",
+          "dateModified": "2026-11-26T22:06:54Z",
+          "description": "A New York Times report lends credence to long-held belief that torture method was more widely used than acknowledged.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Report: CIA tortured more people with waterboarding than US agency admitted",
+          "uploadDate": "2026-11-26T22:06:54Z",
+          "description": "A New York Times report lends credence to long-held belief that torture method was more widely used than acknowledged."
+        }
+      ],
+      "source_excerpts": [
+        "A New York Times report lends credence to the long-held belief that the torture method was more widely used than acknowledged.",
+        "The New York Times has reported that the United States Central Intelligence Agency (CIA) may have waterboarded more people than it previously admitted."
+      ]
+    },
+    "14": {
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o",
+      "response_sha256": "f99e41ba955486e9ad0b6301f42d7fa821cc0909e69640d2f13a3f0b42fe78e8",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "'Horrible spike' in flu warning as hospital admissions surge",
+          "datePublished": "2026-11-26T22:06:24.819Z",
+          "dateModified": "2026-11-27T00:20:10.978Z",
+          "description": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o"
+        }
+      ],
+      "source_excerpts": [
+        "A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.",
+        "The UK Health Security Agency (UKHSA) said hospital admission rates had soared by almost 80% over the last week to the highest at this time of year since before the Covid pandemic."
+      ]
+    },
+    "15": {
+      "url": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o",
+      "response_sha256": "07b24accde724115e71dfe582b1f0890db23f5b2d0b976ac06e25b400cad244b",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "UK net migration at lowest level since 1997 as asylum claims also fall",
+          "datePublished": "2026-11-26T13:03:29.690Z",
+          "dateModified": "2026-11-26T14:55:16.522Z",
+          "description": "Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic.",
+          "url": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o"
+        }
+      ],
+      "source_excerpts": [
+        "Net migration to the UK has fallen to 77,000 in the year to the end of June - the lowest level this century, other than during the pandemic, Office for National Statistics (ONS) figures show.",
+        "Excluding the limited movements of people during the worldwide travel restrictions in 2020, the figures show the number of people arriving in the UK, minus those leaving, tumbled 92% from the record high of 944,000 in the year to March 2023."
+      ]
+    },
+    "16": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/bangladesh-garment-workers-clash-with-police-over-low-wages",
+      "response_sha256": "2d0d906e74d3cf11ec5f51ced547879786ccbd3b2e14885b41d98fa291f62b8a",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Bangladesh garment workers clash with police over low wages",
+          "uploadDate": "2026-11-26T21:04:39Z",
+          "description": "Bangladeshi garment workers clashed with police after a 36% minimum wage increase fell short of their demands."
+        }
+      ],
+      "source_excerpts": [
+        "Bangladeshi garment workers clashed with police a day after securing a 36% minimum wage increase that fell short of their demands. Labour rights groups are urging global fashion brands to pay suppliers more, so workers can earn a living wage."
+      ]
+    },
+    "17": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/peru-burns-more-than-10-tonnes-of-seized-drugs",
+      "response_sha256": "76e15237208e0c6a2aa6882534a7f77707adcb3eaa6ddcde68339618e2b3ff55",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Peru burns more than 10 tonnes of seized drugs",
+          "uploadDate": "2026-11-26T19:44:05Z",
+          "description": "Peru began burning 10.7 tonnes of seized narcotics in its seventh and final drug disposal operation of 2026"
+        }
+      ],
+      "source_excerpts": [
+        "Peru began burning 10.7 tonnes of seized narcotics in its seventh and final drug disposal operation of 2026. Officials said the latest incineration brings the annual total destroyed to nearly 65 tonnes, including cocaine-based drugs, marijuana and ketamine."
+      ]
+    },
+    "18": {
+      "url": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown",
+      "response_sha256": "1d102a8adb85a60c34b5c28d0ce66c1a32f723fc1d5c09a26d5a43c20f498cde",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "How a teen’s death raises questions about Colombia’s security crackdown",
+          "datePublished": "2026-11-26T16:49:59Z",
+          "dateModified": "2026-11-26T16:49:59Z",
+          "description": "President Abelardo de la Espriella’s campaign against armed groups has resulted in accusations of extrajudicial killing.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown"
+        }
+      ],
+      "source_excerpts": [
+        "President Abelardo de la Espriella has pledged to crush criminal organisations. But has his campaign come at the expense of civilian safety?",
+        "Bogota, Colombia – On the afternoon of September 13, Marelvis Rodriguez said goodbye to her 18-year-old son for the last time."
+      ]
+    },
+    "19": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack",
+      "response_sha256": "0d7e87b99266868fb196ab5dd5971cc87f60ef5c0d60141e2422ab1e6c0b5457",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
+          "datePublished": "2026-11-26T23:07:36Z",
+          "dateModified": "2026-11-26T23:07:36Z",
+          "description": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
+          "uploadDate": "2026-11-26T23:07:36Z",
+          "description": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order."
+        }
+      ],
+      "source_excerpts": [
+        "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
+        "Israeli settlers have smashed the foundations of two homes belonging to a Palestinian family in the occupied West Bank after attacks stopped the family from returning."
+      ]
+    },
+    "20": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again",
+      "response_sha256": "e1d577d06aeb14807678caebadf49ccd137a6846b317060484cd28619e4d981c",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Why are winter rains forcing Palestinians in Gaza to flee again?",
+          "datePublished": "2026-11-26T19:19:12Z",
+          "dateModified": "2026-11-26T19:19:45Z",
+          "description": "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Why are winter rains forcing Palestinians in Gaza to flee again?",
+          "uploadDate": "2026-11-26T19:19:12Z",
+          "description": "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable."
+        }
+      ],
+      "source_excerpts": [
+        "Israeli restrictions on humanitarian aid, damaged buildings and flooded tents leave displaced Palestinians vulnerable.",
+        "When heavy rain swept through az-Zawayda in central Gaza in early November, water rushed into Jaber al-Kaseeh’s tent, soaking his family’s mattresses and spoiling their food."
+      ]
+    },
+    "21": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/syrian-children-continue-learning-amid-the-ruins-of-war-in-idlib",
+      "response_sha256": "e2bd4f788ebe41e6a13a93885fe136bd5e48ccbf29c3df6d2939412c23e0e7c9",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Syrian children continue learning amid the ruins of war in Idlib",
+          "uploadDate": "2026-11-26T17:32:21Z",
+          "description": "Syria reopened a semi destroyed school in Idlib province"
+        }
+      ],
+      "source_excerpts": [
+        "Syrian children continue learning amid the ruins of war in Idlib",
+        "Syria reopened a semi destroyed school in Idlib province, students are continuing their education despite some classrooms having no doors or windows.  The school was damaged by the fighting that took place during the Syrian civil war."
+      ]
+    },
+    "22": {
+      "url": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag",
+      "response_sha256": "98af3a745a45923718ebfccb94e385b01bad7d7e1b24c29f02baefd5569fccdd",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Georgian police clash with Turkiye’s Besiktas fans over Palestinian flag",
+          "datePublished": "2026-11-26T23:37:17Z",
+          "dateModified": "2026-11-26T23:37:17Z",
+          "description": "Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after confrontation between fans and police.",
+          "mainEntityOfPage": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag"
+        }
+      ],
+      "source_excerpts": [
+        "Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after confrontation between fans and police in Georgia.",
+        "Georgian police have clashed with fans of Turkiye’s Besiktas after they unfurled a Palestinian flag during a Europa League game against Israel’s Hapoel Beer-Sheva."
+      ]
+    },
+    "23": {
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
+      "response_sha256": "73d3dcfa655b6c8b1221efd1782d6a64382b76f42fb39500505f2328c5e96ecb",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
+          "datePublished": "2026-11-26T14:44:26.103Z",
+          "dateModified": "2026-11-26T14:44:26.103Z",
+          "description": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o"
+        }
+      ],
+      "source_excerpts": [
+        "Gérard Depardieu has faced a series of allegations in recent years on film sets and elsewhere",
+        "French film actor Gérard Depardieu is to stand trial for the alleged rape of actress Charlotte Arnould, a Paris appeals court has confirmed."
+      ]
+    },
+    "24": {
+      "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do",
+      "response_sha256": "8faed70e7522a291df0af34dadc61cb97add9e72e64b2a9243cc640dbba2e302",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Med Emre: Diesel tanker carrying tonnes capsizes near Ibiza, killing one",
+          "datePublished": "2026-11-26T11:27:42.584Z",
+          "dateModified": "2026-11-26T22:01:22.522Z",
+          "description": "The possible environmental damage is still being assessed by Spain's sea rescue service.",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c9gklryvj24do"
+        }
+      ],
+      "source_excerpts": [
+        "The Med Emre vessel capsized near Ibiza and Spain's Clara Campoamor, a pollution control vessel, was sent to assess the environmental impact",
+        "An oil tanker carrying up to 7,000 tonnes of diesel has capsized off the coast of Ibiza, leaving one crew member dead, authorities have said."
+      ]
+    },
+    "25": {
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o",
+      "response_sha256": "b10d315437705d6cd595b864d2d95bc2443ae40136dc5c09f8c3fdaa198a680b",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Second court defeat for Trump's deep-sea mining ambitions",
+          "datePublished": "2026-11-26T18:22:28.035Z",
+          "dateModified": "2026-11-26T18:22:28.035Z",
+          "description": "Second judge rules against Trump administration's plans to lease areas of ocean floor and survey for mining.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o"
+        }
+      ],
+      "source_excerpts": [
+        "Campaigners worried the mining could impact sea turtles in the area ",
+        "The Trump administration's plans to begin deep-sea mining in the Pacific have hit a second legal setback after a federal judge ruled plans to lease areas of sea-floor off the Northern Mariana Islands violated the Endangered Species Act (ESA)."
+      ]
+    },
+    "26": {
+      "url": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation",
+      "response_sha256": "1f786dcebd68fb5c4030eb25bdedb31ead40e07777d8bbf481d98b403fe37180",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Trump calls GDP data released before midterms ‘fake’, demands investigation",
+          "datePublished": "2026-11-26T18:27:27Z",
+          "dateModified": "2026-11-26T18:27:27Z",
+          "description": "President says it was a deliberate decision to release ‘fake’ growth numbers before US midterm elections.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation"
+        }
+      ],
+      "source_excerpts": [
+        "President says it was a deliberate decision to release ‘fake’ growth numbers before US midterm elections.",
+        "United States President Donald Trump has accused his Department of Commerce of purposely issuing incorrect economic growth figures before the midterm elections and says he wants to launch an investigation."
+      ]
+    },
+    "27": {
+      "url": "https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child",
+      "response_sha256": "7fbaed35c2677a074ab53234f61db7ed4e769da879c799a6a8d36e0393a5eef4",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Musk pledges two SpaceX shares for every US child",
+          "datePublished": "2026-11-26T20:19:22Z",
+          "dateModified": "2026-11-26T20:19:22Z",
+          "description": "US children would receive one share from SpaceX and one from him personally, Musk said.",
+          "mainEntityOfPage": "https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child"
+        }
+      ],
+      "source_excerpts": [
+        "US children would receive one share from SpaceX and one from him personally, Musk said.",
+        "Elon Musk plans to gift every child in the United States two SpaceX shares, as he attempts to build public support for his satellite and artifical intelligence businesses during a period of intense public and political scrutiny of the technology sector."
+      ]
+    },
+    "28": {
+      "url": "https://www.aljazeera.com/news/2026/11/26/behind-the-doors-of-psychiatric-institutions-patient-care-turns-into-abuse",
+      "response_sha256": "c3a178470d475b1175042de468f4d03426933ed3d8292dad9b34082016c58d23",
+      "publication_metadata": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Psychiatric care under scrutiny after abuse scandals in Croatia and Bosnia",
+          "datePublished": "2026-11-26T19:07:44Z",
+          "dateModified": "2026-11-26T19:07:44Z",
+          "description": "Persistent failures in psychiatric care have been exposed, including staff shortages, poor training and weak oversight.",
+          "mainEntityOfPage": "https://www.aljazeera.com/news/2026/11/26/behind-the-doors-of-psychiatric-institutions-patient-care-turns-into-abuse"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Psychiatric care under scrutiny after abuse scandals in Croatia and Bosnia",
+          "uploadDate": "2026-11-26T19:07:44Z",
+          "description": "Persistent failures in psychiatric care have been exposed, including staff shortages, poor training and weak oversight."
+        }
+      ],
+      "source_excerpts": [
+        "Persistent failures in psychiatric care have been exposed, including staff shortages, inadequate training and weak oversight.",
+        "Thousands gathered in Zagreb’s Ban Josip Jelacic Square on Saturday, carrying white pillows marked with bloody handprints."
+      ]
+    },
+    "29": {
+      "url": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo",
+      "response_sha256": "2f50cdfa4fc1953ade913f5803693f679729d3092ed5ec0574499d0babf72e8e",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Huntingdon train knifeman guilty of trying to murder 14 people",
+          "datePublished": "2026-11-26T18:18:43.967Z",
+          "dateModified": "2026-11-26T19:00:33.498Z",
+          "description": "Anthony Williams, 33, is convicted of 10 attacks on a train and four in Peterborough and London.",
+          "url": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo"
+        }
+      ],
+      "source_excerpts": [
+        "Anthony Williams, 33, will be sentenced across two days in February",
+        "A knifeman has been found guilty of attempting to murder 14 people, including 10 on board a train to London."
+      ]
+    },
+    "30": {
+      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
+      "response_sha256": "80701c11a5dbdc69883161b59d6a1c39a2736151f7443f28f602eb8db5052e25",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "UK to pay 'participation' fee to deliver EU deals",
+          "datePublished": "2026-11-26T23:17:12.619Z",
+          "dateModified": "2026-11-26T23:17:12.619Z",
+          "description": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
+          "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/ck2057x387ego"
+        }
+      ],
+      "source_excerpts": [
+        "The UK has agreed the deals in a bit to cut red tape for British companies",
+        "The UK will pay a \"participation fee\" to the EU as part of the deals agreed by Andy Burnham, according to legal documents."
+      ]
+    },
+    "31": {
+      "url": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o",
+      "response_sha256": "d26200020c33b93f7ab75e334a1d90b5bb19bbae19a0508c5165b0c2ce2c7fdd",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Nearly 100 Labour MPs including ministerial aides oppose Rosebank oil field",
+          "datePublished": "2026-11-26T16:05:35.461Z",
+          "dateModified": "2026-11-26T16:29:54.565Z",
+          "description": "Energy Secretary Miatta Fahnbulleh is due to make a decision on whether to give the go-ahead for drilling in the oil field off the north-west coast of Shetland within weeks.",
+          "url": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o"
+        }
+      ],
+      "source_excerpts": [
+        "Ministerial aides are among nearly 100 Labour MPs who have signed a letter to the prime minister to express their opposition to the Rosebank oil field.",
+        "The government could also face resignations from junior ranks if the project goes ahead, the BBC has been told."
+      ]
+    },
+    "32": {
+      "url": "https://www.bbc.co.uk/news/articles/c6808dv4e817o",
+      "response_sha256": "df87e43caa53cfd30d24a8c95adfb63bc00e13c48098802ea4b19057c340706d",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Mandelson kept lobby firm shares for months as US ambassador despite conflict of interest fears, documents show",
+          "datePublished": "2026-11-26T15:46:08.176Z",
+          "dateModified": "2026-11-26T18:22:31.751Z",
+          "description": "The peer was sacked as ambassador last year over his relationship with the convicted sex offender Jeffrey Epstein.",
+          "url": "https://www.bbc.co.uk/news/articles/c6808dv4e817o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c6808dv4e817o"
+        }
+      ],
+      "source_excerpts": [
+        "Lord Mandelson still held shares in his lobbying company eight months after becoming US ambassador, despite government concens about conflicts of interest, newly released documents show.",
+        "The peer was sacked as ambassador last year by Sir Keir Starmer following revelations about the extent of his relationship with the late convicted sex offender Jeffrey Epstein."
+      ]
+    },
+    "33": {
+      "url": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o",
+      "response_sha256": "328d05ae9a4612cc60c87068e323bd7d409137586fb8ce36820d06d591938461",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Tommy Robinson charged with failing to give phone Pin to police at Heathrow airport",
+          "datePublished": "2026-11-26T14:53:37.003Z",
+          "dateModified": "2026-11-26T14:53:37.003Z",
+          "description": "Robinson, whose real name is Stephen Yaxley-Lennon, is due to appear at Westminster Magistrates' Court on 14 December.",
+          "url": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwly4v7nvxl5o"
+        }
+      ],
+      "source_excerpts": [
+        "Far-right activist Tommy Robinson has been charged with failing to provide his phone's pin code to police at Heathrow Airport. ",
+        "The alleged incident happened when Robinson, whose real name is Stephen Yaxley-Lennon, was detained after returning to the UK from Russia via Turkey on 13 June this year."
+      ]
+    },
+    "34": {
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
+      "response_sha256": "6f66d3766b948e22a5029c4148e23a59631f0c23b4f527474cbc2c5f8299f4b7",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Why there's a shortage of lift and escalator mechanics",
+          "datePublished": "2026-11-27T00:02:19.233Z",
+          "dateModified": "2026-11-27T00:02:19.233Z",
+          "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo"
+        }
+      ],
+      "source_excerpts": [
+        "Jim Lembesis has been working on elevators in Chicago for 47 years",
+        "Some of them are angry. Nerves are frayed. Many of them are just relieved that he's here."
+      ]
+    },
+    "35": {
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo",
+      "response_sha256": "8c771101f4723f8ed376f78424b04a831709b0d147c29254199afdcb465585d9",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "New boss appointed to lead Travelodge after boss quit in August",
+          "datePublished": "2026-11-26T12:03:49.220Z",
+          "dateModified": "2026-11-26T12:03:49.220Z",
+          "description": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo"
+        }
+      ],
+      "source_excerpts": [
+        "Peter Krueger will lead Travelodge after a turbulent few months",
+        "Travelodge has appointed a former Tui executive to become its new boss from the start of December."
+      ]
+    },
+    "36": {
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo",
+      "response_sha256": "8bd02f05f8fcc911534c715ca6fc8da418a6ee55510bf517ea8576db53f46152",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Norse Atlantic suspends all flights as it faces potential collapse",
+          "datePublished": "2026-11-26T11:38:45.423Z",
+          "dateModified": "2026-11-26T14:28:22.079Z",
+          "description": "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline.",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo"
+        }
+      ],
+      "source_excerpts": [
+        "The Norwegian low cost carrier Norse Atlantic Airways has suspended all flights as it rushes to resolve what it warned is a critical financial situation.",
+        "The airline said if no solution can be found, it intends to file for bankruptcy."
+      ]
+    },
+    "37": {
+      "url": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo",
+      "response_sha256": "f240564f5093184ee7dd4d28c2ecb42ff501434cbe1d1a712755d87cf596f2fb",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Drivers over 70 face eye tests every three years under new plans",
+          "datePublished": "2026-11-26T11:21:45.785Z",
+          "dateModified": "2026-11-26T11:21:45.785Z",
+          "description": "The changes could see drivers over 70 stripped of licences if they do not meet standards.",
+          "url": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo"
+        }
+      ],
+      "source_excerpts": [
+        "Over-70s will have to take eye tests every three years or face losing their driving licence under new road safety plans.",
+        "Mandatory eyesight tests are part of the Department for Transport's (DfT) road safety strategy, expected within weeks."
+      ]
+    },
+    "38": {
+      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo",
+      "response_sha256": "f0125c885d0ddc45b32df3e1a09520249879f06d9d1e961772cbeb8aa4ec41e8",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Millions of people to see average monthly mortgage payments rise by £100",
+          "datePublished": "2026-11-26T14:00:20.672Z",
+          "dateModified": "2026-11-26T14:00:20.672Z",
+          "description": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
+          "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo"
+        }
+      ],
+      "source_excerpts": [
+        "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.",
+        "About 6.5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals."
+      ]
+    },
+    "39": {
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo",
+      "response_sha256": "2c672b85b99a074694636a735b64d64cd5b39409c1c13058784e3957553f5ad2",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Floating nature islands installed in Glasgow parks as Games legacy",
+          "datePublished": "2026-11-26T22:54:18.792Z",
+          "dateModified": "2026-11-26T22:54:18.792Z",
+          "description": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo"
+        }
+      ],
+      "source_excerpts": [
+        "Volunteers from local communities have been involved in setting out the plants",
+        "Floating islands are being installed on ponds in five of Glasgow's parks as part of the 2026 Commonwealth Games legacy."
+      ]
+    },
+    "40": {
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+      "response_sha256": "b360ad3e7b9e954d4f76ac3386ede03706202d51d191d2962a8dda94aa2541a4",
+      "publication_metadata": [
+        {
+          "@type": "ReportageNewsArticle",
+          "headline": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
+          "datePublished": "2026-11-26T23:08:12.808Z",
+          "dateModified": "2026-11-26T23:08:12.808Z",
+          "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+          "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo"
+        }
+      ],
+      "source_excerpts": [
+        "Trump boosts Nvidia boss return but are US politicians on board?",
+        "Jensen Huang's extraordinary return as Nvidia's boss rocked not only its shares in New York but also sent shockwaves through the artificial intelligence (AI) industry around the world."
+      ]
+    },
+    "41": {
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crx27984p14jo",
+      "response_sha256": "4c069170189f61c65007215c7d77142a54f097255ac90f51091e915544e7d036",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Rishabh Pant: India star joins New Zealand club match under false name",
+          "datePublished": "2026-11-26T16:21:44.321Z",
+          "dateModified": "2026-11-26T16:21:44.321Z",
+          "description": "India wicketkeeper Rishabh Pant unexpectedly joins a club game in Christchurch before the second Test against New Zealand and scores 54 off 21 balls.",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/crx27984p14jo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/cricket/articles/crx27984p14jo"
+        }
+      ],
+      "source_excerpts": [
+        "India wicketkeeper Rishabh Pant made a surprise appearance for a club team in Christchurch under the false name 'Stan Stan'. ",
+        "Pant, 29, played for the Open House Swingers against The Chosen Ones and smashed 54 from 21 balls in a 16-run win. "
+      ]
+    },
+    "42": {
+      "url": "https://www.bbc.co.uk/sport/cricket/videos/cqglrnk7dgdko",
+      "response_sha256": "267ebe1caf10ad2bfa0dcb3b8ef29ade11b9c68e253ef289ba06d34cfa2b1274",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Cricket: Sarah Glenn makes history after bowling Deandra Dottin out with a free ball in WBBL after batter was timed out",
+          "uploadDate": "2026-11-26T10:03:36.533Z",
+          "description": "Watch the moment England's Sarah Glenn makes history in the women's Big Bash League as she bowls at an empty set of stumps with a 'free ball', to dismiss Deandra Dottin after the batter was ruled to have taken too long to face the delivery."
+        }
+      ],
+      "source_excerpts": [
+        "Watch the moment England's Sarah Glenn makes history in the women's Big Bash League as she bowls at an empty set of stumps with a 'free ball', to dismiss Deandra Dottin after the batter was ruled to have taken too long to face the delivery.",
+        "READ MORE: Dottin out to 'free ball' after historic WBBL decision"
+      ]
+    },
+    "43": {
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo",
+      "response_sha256": "64c53c4acd2f3f87cbc56075e6014ee65225be808fe22115dd823c75c8a6e8fa",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Davis Cup Finals 2026: Great Britain beat Germany to reach semi-finals",
+          "datePublished": "2026-11-26T15:05:58.356Z",
+          "dateModified": "2026-11-26T17:20:42.361Z",
+          "description": "Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a decisive doubles tie against Germany in Bologna.",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo"
+        }
+      ],
+      "source_excerpts": [
+        "Highlights: Skupski and Patten win thrilling doubles match to seal Davis Cup win",
+        "Great Britain advanced to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski won a decisive doubles tie against third seeds Germany in Bologna."
+      ]
+    },
+    "44": {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o",
+      "response_sha256": "49b156997312b4aee46af311b02f39ed382ab8d7c81f71c0199551b49b4dd8ae",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Laura Freigang: Germany forward banned for missing drugs tests",
+          "datePublished": "2026-11-26T17:12:45.893Z",
+          "dateModified": "2026-11-26T17:12:45.893Z",
+          "description": "Germany international Laura Freigang is suspended from football for 16 months over issues relating to three drugs tests.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o"
+        }
+      ],
+      "source_excerpts": [
+        "Laura Freigang has scored 17 goals in 45 appearances for Germany",
+        "Germany international Laura Freigang has been suspended from football for 16 months over issues with three drugs tests."
+      ]
+    },
+    "45": {
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo",
+      "response_sha256": "82fc5f41cac5b974d770471938f4786d79ae0e83aead34561320c4017f3d3d10",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "No post-match drug testing in South Africa v New Zealand series",
+          "datePublished": "2026-11-26T21:20:37.750Z",
+          "dateModified": "2026-11-26T21:20:37.750Z",
+          "description": "No post-match samples was taken from South Africa and New Zealand players during their four-Test series earlier this year.",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo"
+        }
+      ],
+      "source_excerpts": [
+        "The Springboks and All Blacks played three Tests in South Africa before a fourth in the American city of Baltimore",
+        "South Africa and New Zealand players were not subjected to a single post-match drugs test by anti-doping authorities when they contested this year's Rugby's Greatest Rivalry series."
+      ]
+    },
+    "46": {
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o",
+      "response_sha256": "a6926cac15c6eaeea06c2185e540610d4a8b69f42069ea16021d63c0dad7d614",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Boston marathon: Aaron Beggs from Northern Ireland wins fair play award for helping fellow runner finish",
+          "datePublished": "2026-11-26T15:58:38.806Z",
+          "dateModified": "2026-11-26T15:58:38.806Z",
+          "description": "Northern Ireland's Aaron Beggs is one of two runners awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the Boston Marathon.",
+          "url": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/athletics/articles/cm36gj08xn94o"
+        }
+      ],
+      "source_excerpts": [
+        "Robson De Oliveira and Aaron Beggs stopped to help carry an exhausted Ajay Haridasse over the finish line",
+        "Northern Ireland's Aaron Beggs is one of two runners who have been awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the Boston Marathon."
+      ]
+    },
+    "47": {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o",
+      "response_sha256": "37de90b63d82f922cfeffe72482d2eab0a1bfdf94a0d0ff44bf3eb3dcd7887e9",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Dominic Calvert-Lewin: Leeds United striker signs new contract until 2029",
+          "datePublished": "2026-11-26T18:00:31.606Z",
+          "dateModified": "2026-11-26T18:00:31.606Z",
+          "description": "England international Dominic Calvert-Lewin signs a new contract to stay with Leeds United until 2029.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o"
+        }
+      ],
+      "source_excerpts": [
+        "Calvert-Lewin joined Leeds United in 2025 after nine years at Everton",
+        "Dominic Calvert-Lewin has signed a new contract to stay with Leeds United until 2029."
+      ]
+    },
+    "48": {
+      "url": "https://www.bbc.co.uk/news/videos/c6evr2y40v0jo",
+      "response_sha256": "8bc46b943348f6b72124666158d8c08b71239534f51d4eb6984d09462556058c",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Hong Kong fire: I found my dad's watch in the ashes of Wang Fuk Court blaze",
+          "uploadDate": "2026-11-26T23:03:16.831Z",
+          "description": "The city marks a year since a huge blaze tore through seven apartment blocks, killing 168 people."
+        }
+      ],
+      "source_excerpts": [
+        "Mr So's parents, both in their 80s, were among the 168 people killed in last year's Hong Kong tower-block blaze - the deadliest the city had seen in decades.",
+        "Their building was the first of the Wang Fuk Court complex to catch fire, and their bodies were burned beyond recognition."
+      ]
+    },
+    "49": {
+      "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo",
+      "response_sha256": "8204c9383e427f8d3dd6db6a47c6fd15be545b1bf0588ae718b6242fad50ce16",
+      "publication_metadata": [
+        {
+          "@type": "VideoObject",
+          "name": "Watch: Fireball steals the show during Thanksgiving drone display in Indiana",
+          "uploadDate": "2026-11-26T16:18:30.170Z",
+          "description": "The glowing object was captured on video as holiday-themed drones illuminated the night sky."
+        }
+      ],
+      "source_excerpts": [
+        "A bright fireball streaked across the sky in Fort Wayne, Indiana, during a Thanksgiving Eve drone show, surprising spectators watching the city's annual Night of Lights celebration.",
+        "The glowing object was captured on video during the holiday-themed drone display."
+      ]
+    },
+    "50": {
+      "url": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo",
+      "response_sha256": "25035ebc74b0f06f247fe2ddde58f79cd792ec44b77cf5bf842703f10a4fd6ab",
+      "publication_metadata": [
+        {
+          "@type": "Article",
+          "headline": "Golf: Nick Faldo urges LIV stars to 'chip in' for unpaid firms",
+          "datePublished": "2026-11-26T11:45:31.770Z",
+          "dateModified": "2026-11-26T11:45:31.770Z",
+          "description": "The six-time major winner calls on those who benefited financially from LIV Golf to help small businesses still owed money by the tour.",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo",
+          "mainEntityOfPage": "https://www.bbc.co.uk/sport/golf/articles/ckq6emzlegjyo"
+        }
+      ],
+      "source_excerpts": [
+        "Sir Nick Faldo has suggested, external those who financially benefited from LIV Golf should \"chip in and take care of\" businesses owed money by the Saudi-backed tour.",
+        "His comments have been welcomed by UK companies still waiting to be paid."
+      ]
+    }
+  }
+}
